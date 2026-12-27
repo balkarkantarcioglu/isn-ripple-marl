@@ -1,0 +1,102 @@
+# Günlük kararlarla referans politikaları, öğrenen ajanları ve kesin çözümleri karşılaştırır.
+
+name: g7
+out_root: data/campaign/g7
+
+timesteps: 600000
+rollout: 2048
+# Bu sayı her işçi için ayrı ayrı geçerlidir.
+torch_threads: 1
+
+# Politikalar aynı değerlendirme tohumlarıyla karşılaştırılır.
+# `train_n` belirtilirse eğitim listesinin başından bu sayıda tohum alınır.
+train_seeds: {start: 0, n: 100}
+eval_seeds: {start: 0, n: 300}
+
+rl_policies:
+  - {name: B4_central,  algo: b4,    info_sharing: local}
+  - {name: IPPO_local,  algo: ippo,  info_sharing: local}
+  - {name: IPPO_shared, algo: ippo,  info_sharing: shared}
+  - {name: MAPPO_ctde,  algo: mappo, info_sharing: local}
+
+reference_policies: [B0_noop, B1_kural, B2_greedy_substitute]
+
+# `oracle` geleceği bilen planlayıcıyı, `dp_rl` kısıtlı DP çözümünü belirtir.
+# Firmalar ikame kapasitesini paylaştığında `exact_joint` ile ortak DP çözülür.
+scenarios:
+  - key: emp
+    phase: 1
+    label: "Ana senaryo (ampirik talep)"
+    base_config: configs/baseline_daily.yaml
+    stochasticity: empirical
+    exact: [oracle, dp_serbest, dp_rl]
+
+  - key: hard1
+    phase: 2
+    label: "İkame kapasitesi 3 günde 1 birim (ampirik)"
+    base_config: configs/baseline_daily_hard1.yaml
+    stochasticity: empirical
+    exact: [oracle, dp_serbest, dp_rl]
+    exact_joint: true
+  - key: hard2
+    phase: 2
+    label: "İkame kapasitesi 3 günde 2 birim (ampirik)"
+    base_config: configs/baseline_daily_hard2.yaml
+    stochasticity: empirical
+    exact: [oracle, dp_serbest, dp_rl]
+    exact_joint: true
+  - key: hard3
+    phase: 2
+    label: "İkame kapasitesi 3 günde 3 birim (ampirik)"
+    base_config: configs/baseline_daily_hard3.yaml
+    stochasticity: empirical
+    exact: [oracle, dp_serbest, dp_rl]
+    exact_joint: true
+
+  - key: partial
+    phase: 3
+    label: "Kısmi karşılama (ampirik)"
+    base_config: configs/baseline_daily_partial.yaml
+    stochasticity: empirical
+    exact: [oracle, dp_serbest, dp_rl]
+  - key: poisson
+    phase: 3
+    label: "Poisson talep"
+    base_config: configs/baseline_daily.yaml
+    stochasticity: demand_only
+    exact: [oracle, dp_serbest, dp_rl]
+  - key: full
+    phase: 3
+    label: "Tam rassallık (talep, kesinti başlangıcı ve teslim süresi)"
+    base_config: configs/baseline_daily.yaml
+    stochasticity: full
+    exact: []
+
+  - {key: lam0, train_n: 30,  phase: 4, label: "λ=0 (ampirik)",  base_config: configs/baseline_daily.yaml,
+     stochasticity: empirical, overrides: {odul.viability_weight: 0.0},  exact: [oracle, dp_serbest, dp_rl]}
+  - {key: lam2, train_n: 30,  phase: 4, label: "λ=2 (ampirik)",  base_config: configs/baseline_daily.yaml,
+     stochasticity: empirical, overrides: {odul.viability_weight: 2.0},  exact: [oracle, dp_serbest, dp_rl]}
+  - {key: lam4, train_n: 30,  phase: 4, label: "λ=4 (ampirik)",  base_config: configs/baseline_daily.yaml,
+     stochasticity: empirical, overrides: {odul.viability_weight: 4.0},  exact: [oracle, dp_serbest, dp_rl]}
+  - {key: lam6, train_n: 30,  phase: 4, label: "λ=6 (ampirik)",  base_config: configs/baseline_daily.yaml,
+     stochasticity: empirical, overrides: {odul.viability_weight: 6.0},  exact: [oracle, dp_serbest, dp_rl]}
+  - {key: lam12, train_n: 30, phase: 4, label: "λ=12 (ampirik)", base_config: configs/baseline_daily.yaml,
+     stochasticity: empirical, overrides: {odul.viability_weight: 12.0}, exact: [oracle, dp_serbest, dp_rl]}
+
+  - key: det
+    phase: 5
+    label: "Deterministik senaryo (günlük kararlar)"
+    base_config: configs/baseline_daily.yaml
+    stochasticity: deterministic
+    train_n: 30
+    eval_seeds: [0]
+    exact: [oracle, dp_serbest, dp_rl]
+
+# Ampirik taleple eğitilen politikalar yeniden eğitilmeden sınanır.
+# `k_grid` gama dağılımının şekil parametrelerini içerir. `dur_grid` içindeki süreler gün cinsindendir.
+shift:
+  phase: 6
+  source_scenario: emp
+  k_grid: [2, 4, 8]
+  dur_grid: [40, 60, 80]
+  eval_seeds: {start: 0, n: 100}

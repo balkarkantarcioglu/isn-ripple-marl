@@ -1,0 +1,123 @@
+# Bu deney dosyasını `scripts/g11t_spec_uret.py` üretir.
+name: g11v
+out_root: data/campaign/g11v
+config_overrides:
+  uretim.p_yenileme: hedefe_tamamla
+  karar.b1_zaman: gun_basi
+  disrupsiyon.pencere_baslangici: gercek
+  envanter.kayip_tedarik: dusulur
+  envanter.toparlanma_kontrolu: true
+  uretim.dogrudan_uretim: her_zaman
+  stokastisite.rng_akislari: ayri
+  karar.eylem_kumesi: bekle_ikame
+  karar.merkezi_eylem: firma_basina
+  karar.uyum_herkese: true
+  gozlem.yoldaki: true
+  stokastisite.ilk_bolum: akistan
+  envanter.ikame_stogu: ayri
+timesteps: 600000
+rollout: 2048
+torch_threads: 1
+joint_max_parallel: 2
+train_seeds:
+  start: 0
+  n: 100
+eval_seeds:
+  start: 600000
+  n: 100
+reference_policies:
+- B0_noop
+- B1_kural
+- B2_greedy_substitute
+- B5_esik_ikame
+- B6_esik_hiyerarsi
+tuning_seeds:
+  start: 500000
+  n: 100
+ctde_guncelleme: sb3
+dp_cap_inv: 14
+dp_cap_order: 6
+rl_policies:
+- name: B4_central
+  algo: b4
+  info_sharing: local
+  timesteps: 200000
+  hp:
+    learning_rate: 0.001
+- name: IPPO_local
+  algo: ippo
+  info_sharing: local
+  timesteps: 600000
+  hp:
+    learning_rate: 0.001
+- name: IPPO_shared
+  algo: ippo
+  info_sharing: shared
+  timesteps: 600000
+  hp:
+    learning_rate: 0.001
+- name: MAPPO_ctde
+  algo: mappo
+  info_sharing: local
+  timesteps: 600000
+  hp:
+    learning_rate: 0.001
+- name: IPPO_ctrl
+  algo: ippo_ctde
+  info_sharing: local
+  timesteps: 600000
+  hp:
+    learning_rate: 0.001
+scenarios:
+- key: emp
+  phase: 1
+  label: Ana senaryo (ampirik talep)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: empirical
+  exact: []
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+  train_n: 30
+- key: hard1
+  phase: 2
+  label: İkame kapasitesi 3 günde 1 birim (ampirik)
+  base_config: configs/baseline_daily_hard1.yaml
+  stochasticity: empirical
+  exact: []
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+  train_n: 30
+- key: hard2
+  phase: 2
+  label: İkame kapasitesi 3 günde 2 birim (ampirik)
+  base_config: configs/baseline_daily_hard2.yaml
+  stochasticity: empirical
+  exact: []
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+  train_n: 30
+- key: hard3
+  phase: 2
+  label: İkame kapasitesi 3 günde 3 birim (ampirik)
+  base_config: configs/baseline_daily_hard3.yaml
+  stochasticity: empirical
+  exact: []
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+  train_n: 30

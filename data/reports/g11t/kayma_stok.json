@@ -1,0 +1,112 @@
+{
+ "uretici": "scripts/g11t_kayma_stok.py",
+ "kampanya": "data/campaign/g11t",
+ "k": 4,
+ "hucreler": {
+  "k4_d40": {
+   "B0_noop": {
+    "n": 300,
+    "maliyet": 2538.54,
+    "ikame_birim": 0.0,
+    "stok_birim_gun": 1766.1433333333334,
+    "yeniden_baslama_sonrasi_stok_birim_gun": 404.52666666666664,
+    "stoksuz_firma_gun": 79.72666666666667,
+    "yeniden_baslama_gunu_ort": 98.45,
+    "yeniden_baslama_gunu_min": 96,
+    "yeniden_baslama_gunu_max": 101
+   },
+   "B2_greedy_substitute": {
+    "n": 300,
+    "maliyet": 2364.2106666666673,
+    "ikame_birim": 57.18666666666667,
+    "stok_birim_gun": 2295.11,
+    "yeniden_baslama_sonrasi_stok_birim_gun": 460.44666666666666,
+    "stoksuz_firma_gun": 0.05333333333333334,
+    "yeniden_baslama_gunu_ort": 98.45,
+    "yeniden_baslama_gunu_min": 96,
+    "yeniden_baslama_gunu_max": 101
+   },
+   "B5_esik_ikame": {
+    "n": 300,
+    "maliyet": 2144.9146666666666,
+    "ikame_birim": 43.57333333333333,
+    "stok_birim_gun": 2002.8833333333334,
+    "yeniden_baslama_sonrasi_stok_birim_gun": 443.21,
+    "stoksuz_firma_gun": 9.753333333333334,
+    "yeniden_baslama_gunu_ort": 98.45,
+    "yeniden_baslama_gunu_min": 96,
+    "yeniden_baslama_gunu_max": 101
+   }
+  },
+  "k4_d60": {
+   "B0_noop": {
+    "n": 300,
+    "maliyet": 2707.8533333333335,
+    "ikame_birim": 0.0,
+    "stok_birim_gun": 1378.1266666666668,
+    "yeniden_baslama_sonrasi_stok_birim_gun": 16.59,
+    "stoksuz_firma_gun": 137.93666666666667,
+    "yeniden_baslama_gunu_ort": 118.29,
+    "yeniden_baslama_gunu_min": 116,
+    "yeniden_baslama_gunu_max": 120
+   },
+   "B2_greedy_substitute": {
+    "n": 300,
+    "maliyet": 2279.3213333333338,
+    "ikame_birim": 82.67333333333333,
+    "stok_birim_gun": 2179.45,
+    "yeniden_baslama_sonrasi_stok_birim_gun": 37.223333333333336,
+    "stoksuz_firma_gun": 0.07666666666666666,
+    "yeniden_baslama_gunu_ort": 118.29,
+    "yeniden_baslama_gunu_min": 116,
+    "yeniden_baslama_gunu_max": 120
+   },
+   "B5_esik_ikame": {
+    "n": 300,
+    "maliyet": 1951.3986666666663,
+    "ikame_birim": 66.69333333333333,
+    "stok_birim_gun": 1734.4266666666667,
+    "yeniden_baslama_sonrasi_stok_birim_gun": 27.71,
+    "stoksuz_firma_gun": 14.996666666666666,
+    "yeniden_baslama_gunu_ort": 118.29,
+    "yeniden_baslama_gunu_min": 116,
+    "yeniden_baslama_gunu_max": 120
+   }
+  },
+  "k4_d80": {
+   "B0_noop": {
+    "n": 300,
+    "maliyet": 2718.846666666667,
+    "ikame_birim": 0.0,
+    "stok_birim_gun": 1361.2166666666667,
+    "yeniden_baslama_sonrasi_stok_birim_gun": 0.0,
+    "stoksuz_firma_gun": 141.31,
+    "yeniden_baslama_gunu_ort": 120.0,
+    "yeniden_baslama_gunu_min": 120,
+    "yeniden_baslama_gunu_max": 120
+   },
+   "B2_greedy_substitute": {
+    "n": 300,
+    "maliyet": 2269.254666666667,
+    "ikame_birim": 82.67333333333333,
+    "stok_birim_gun": 2169.3566666666666,
+    "yeniden_baslama_sonrasi_stok_birim_gun": 0.0,
+    "stoksuz_firma_gun": 0.08,
+    "yeniden_baslama_gunu_ort": 120.0,
+    "yeniden_baslama_gunu_min": 120,
+    "yeniden_baslama_gunu_max": 120
+   },
+   "B5_esik_ikame": {
+    "n": 300,
+    "maliyet": 1938.7519999999995,
+    "ikame_birim": 66.69333333333333,
+    "stok_birim_gun": 1720.02,
+    "yeniden_baslama_sonrasi_stok_birim_gun": 0.0,
+    "stoksuz_firma_gun": 15.2,
+    "yeniden_baslama_gunu_ort": 120.0,
+    "yeniden_baslama_gunu_min": 120,
+    "yeniden_baslama_gunu_max": 120
+   }
+  }
+ }
+}

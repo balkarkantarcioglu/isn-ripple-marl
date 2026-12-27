@@ -1,0 +1,699 @@
+{
+ "uretici": "scripts/g11_stok_olcumleri.py",
+ "senaryo": "emp",
+ "pencere": "58..119. günlerin sonu (yörünge noktaları 59..120)",
+ "politikalar": {
+  "B0_noop": [
+   {
+    "stok_gun": 145.86,
+    "stoksuz_firma_gun": 142.83
+   }
+  ],
+  "B1_kural": [
+   {
+    "stok_gun": 959.27,
+    "stoksuz_firma_gun": 0.07333333333333333
+   }
+  ],
+  "B2_greedy_substitute": [
+   {
+    "stok_gun": 959.27,
+    "stoksuz_firma_gun": 0.07333333333333333
+   }
+  ],
+  "B4_central": [
+   {
+    "stok_gun": 581.4333333333333,
+    "stoksuz_firma_gun": 19.18
+   },
+   {
+    "stok_gun": 588.1933333333334,
+    "stoksuz_firma_gun": 22.576666666666668
+   },
+   {
+    "stok_gun": 478.03333333333336,
+    "stoksuz_firma_gun": 22.623333333333335
+   },
+   {
+    "stok_gun": 422.4866666666667,
+    "stoksuz_firma_gun": 32.89333333333333
+   },
+   {
+    "stok_gun": 436.1533333333333,
+    "stoksuz_firma_gun": 28.566666666666666
+   },
+   {
+    "stok_gun": 443.20666666666665,
+    "stoksuz_firma_gun": 28.406666666666666
+   },
+   {
+    "stok_gun": 451.34,
+    "stoksuz_firma_gun": 28.676666666666666
+   },
+   {
+    "stok_gun": 553.5466666666666,
+    "stoksuz_firma_gun": 24.066666666666666
+   },
+   {
+    "stok_gun": 332.25666666666666,
+    "stoksuz_firma_gun": 59.13333333333333
+   },
+   {
+    "stok_gun": 616.8166666666667,
+    "stoksuz_firma_gun": 14.42
+   },
+   {
+    "stok_gun": 676.04,
+    "stoksuz_firma_gun": 14.503333333333334
+   },
+   {
+    "stok_gun": 512.4533333333334,
+    "stoksuz_firma_gun": 23.053333333333335
+   },
+   {
+    "stok_gun": 484.84,
+    "stoksuz_firma_gun": 24.21
+   },
+   {
+    "stok_gun": 549.1733333333333,
+    "stoksuz_firma_gun": 22.863333333333333
+   },
+   {
+    "stok_gun": 520.0066666666667,
+    "stoksuz_firma_gun": 21.86
+   },
+   {
+    "stok_gun": 651.5666666666667,
+    "stoksuz_firma_gun": 14.63
+   },
+   {
+    "stok_gun": 405.5233333333333,
+    "stoksuz_firma_gun": 36.68333333333333
+   },
+   {
+    "stok_gun": 396.62333333333333,
+    "stoksuz_firma_gun": 41.51
+   },
+   {
+    "stok_gun": 604.27,
+    "stoksuz_firma_gun": 17.7
+   },
+   {
+    "stok_gun": 534.92,
+    "stoksuz_firma_gun": 21.543333333333333
+   },
+   {
+    "stok_gun": 650.96,
+    "stoksuz_firma_gun": 11.77
+   },
+   {
+    "stok_gun": 520.94,
+    "stoksuz_firma_gun": 27.71
+   },
+   {
+    "stok_gun": 580.4533333333334,
+    "stoksuz_firma_gun": 19.38
+   },
+   {
+    "stok_gun": 614.3133333333334,
+    "stoksuz_firma_gun": 18.29
+   },
+   {
+    "stok_gun": 633.7366666666667,
+    "stoksuz_firma_gun": 16.413333333333334
+   },
+   {
+    "stok_gun": 427.96666666666664,
+    "stoksuz_firma_gun": 30.926666666666666
+   },
+   {
+    "stok_gun": 397.86333333333334,
+    "stoksuz_firma_gun": 38.446666666666665
+   },
+   {
+    "stok_gun": 429.96666666666664,
+    "stoksuz_firma_gun": 31.11
+   },
+   {
+    "stok_gun": 627.4966666666667,
+    "stoksuz_firma_gun": 16.446666666666665
+   },
+   {
+    "stok_gun": 451.52,
+    "stoksuz_firma_gun": 28.386666666666667
+   }
+  ],
+  "B5_esik_ikame": [
+   {
+    "stok_gun": 506.02666666666664,
+    "stoksuz_firma_gun": 15.716666666666667
+   }
+  ],
+  "B6_esik_hiyerarsi": [
+   {
+    "stok_gun": 506.02666666666664,
+    "stoksuz_firma_gun": 15.716666666666667
+   }
+  ],
+  "IPPO_ctrl": [
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 425.47333333333336,
+    "stoksuz_firma_gun": 25.38
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 457.84,
+    "stoksuz_firma_gun": 18.023333333333333
+   },
+   {
+    "stok_gun": 401.7866666666667,
+    "stoksuz_firma_gun": 30.7
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 360.97333333333336,
+    "stoksuz_firma_gun": 40.49666666666667
+   },
+   {
+    "stok_gun": 487.29333333333335,
+    "stoksuz_firma_gun": 15.48
+   },
+   {
+    "stok_gun": 451.41333333333336,
+    "stoksuz_firma_gun": 19.15
+   },
+   {
+    "stok_gun": 457.84,
+    "stoksuz_firma_gun": 18.023333333333333
+   },
+   {
+    "stok_gun": 457.88,
+    "stoksuz_firma_gun": 18.016666666666666
+   },
+   {
+    "stok_gun": 455.7866666666667,
+    "stoksuz_firma_gun": 18.39666666666667
+   },
+   {
+    "stok_gun": 456.4033333333333,
+    "stoksuz_firma_gun": 19.39666666666667
+   },
+   {
+    "stok_gun": 448.34,
+    "stoksuz_firma_gun": 19.733333333333334
+   },
+   {
+    "stok_gun": 457.7133333333333,
+    "stoksuz_firma_gun": 18.07
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 457.4266666666667,
+    "stoksuz_firma_gun": 18.10333333333333
+   },
+   {
+    "stok_gun": 457.75333333333333,
+    "stoksuz_firma_gun": 18.063333333333333
+   },
+   {
+    "stok_gun": 457.84,
+    "stoksuz_firma_gun": 18.023333333333333
+   },
+   {
+    "stok_gun": 383.26666666666665,
+    "stoksuz_firma_gun": 36.01
+   },
+   {
+    "stok_gun": 457.75333333333333,
+    "stoksuz_firma_gun": 18.063333333333333
+   },
+   {
+    "stok_gun": 457.08666666666664,
+    "stoksuz_firma_gun": 18.19
+   },
+   {
+    "stok_gun": 442.67333333333335,
+    "stoksuz_firma_gun": 20.93
+   },
+   {
+    "stok_gun": 457.84,
+    "stoksuz_firma_gun": 18.023333333333333
+   },
+   {
+    "stok_gun": 457.84,
+    "stoksuz_firma_gun": 18.023333333333333
+   },
+   {
+    "stok_gun": 447.29333333333335,
+    "stoksuz_firma_gun": 19.856666666666666
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 401.6433333333333,
+    "stoksuz_firma_gun": 30.686666666666667
+   },
+   {
+    "stok_gun": 376.1533333333333,
+    "stoksuz_firma_gun": 36.78666666666667
+   },
+   {
+    "stok_gun": 493.49333333333334,
+    "stoksuz_firma_gun": 14.866666666666667
+   }
+  ],
+  "IPPO_local": [
+   {
+    "stok_gun": 463.95666666666665,
+    "stoksuz_firma_gun": 17.56
+   },
+   {
+    "stok_gun": 497.35333333333335,
+    "stoksuz_firma_gun": 15.003333333333334
+   },
+   {
+    "stok_gun": 444.7733333333333,
+    "stoksuz_firma_gun": 20.31
+   },
+   {
+    "stok_gun": 457.4266666666667,
+    "stoksuz_firma_gun": 18.10333333333333
+   },
+   {
+    "stok_gun": 457.08666666666664,
+    "stoksuz_firma_gun": 18.19
+   },
+   {
+    "stok_gun": 549.9,
+    "stoksuz_firma_gun": 10.086666666666666
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 505.52666666666664,
+    "stoksuz_firma_gun": 15.796666666666667
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 455.6533333333333,
+    "stoksuz_firma_gun": 18.386666666666667
+   },
+   {
+    "stok_gun": 462.87666666666667,
+    "stoksuz_firma_gun": 17.74
+   },
+   {
+    "stok_gun": 475.46666666666664,
+    "stoksuz_firma_gun": 16.6
+   },
+   {
+    "stok_gun": 463.54333333333335,
+    "stoksuz_firma_gun": 17.64
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 454.46666666666664,
+    "stoksuz_firma_gun": 19.116666666666667
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 504.45666666666665,
+    "stoksuz_firma_gun": 13.98
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 457.4266666666667,
+    "stoksuz_firma_gun": 18.10333333333333
+   },
+   {
+    "stok_gun": 457.88,
+    "stoksuz_firma_gun": 18.016666666666666
+   },
+   {
+    "stok_gun": 457.88,
+    "stoksuz_firma_gun": 18.016666666666666
+   },
+   {
+    "stok_gun": 447.36,
+    "stoksuz_firma_gun": 19.873333333333335
+   },
+   {
+    "stok_gun": 493.68666666666667,
+    "stoksuz_firma_gun": 15.4
+   },
+   {
+    "stok_gun": 457.88,
+    "stoksuz_firma_gun": 18.016666666666666
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 457.4266666666667,
+    "stoksuz_firma_gun": 18.10333333333333
+   },
+   {
+    "stok_gun": 457.84,
+    "stoksuz_firma_gun": 18.023333333333333
+   },
+   {
+    "stok_gun": 457.4266666666667,
+    "stoksuz_firma_gun": 18.10333333333333
+   },
+   {
+    "stok_gun": 457.88,
+    "stoksuz_firma_gun": 18.016666666666666
+   }
+  ],
+  "IPPO_shared": [
+   {
+    "stok_gun": 444.04,
+    "stoksuz_firma_gun": 20.44333333333333
+   },
+   {
+    "stok_gun": 471.29,
+    "stoksuz_firma_gun": 17.886666666666667
+   },
+   {
+    "stok_gun": 450.04,
+    "stoksuz_firma_gun": 19.393333333333334
+   },
+   {
+    "stok_gun": 458.70666666666665,
+    "stoksuz_firma_gun": 17.983333333333334
+   },
+   {
+    "stok_gun": 209.95666666666668,
+    "stoksuz_firma_gun": 108.08333333333333
+   },
+   {
+    "stok_gun": 413.74666666666667,
+    "stoksuz_firma_gun": 27.66
+   },
+   {
+    "stok_gun": 457.88,
+    "stoksuz_firma_gun": 18.016666666666666
+   },
+   {
+    "stok_gun": 457.85333333333335,
+    "stoksuz_firma_gun": 18.02
+   },
+   {
+    "stok_gun": 498.10333333333335,
+    "stoksuz_firma_gun": 14.68
+   },
+   {
+    "stok_gun": 457.49333333333334,
+    "stoksuz_firma_gun": 18.09
+   },
+   {
+    "stok_gun": 457.8666666666667,
+    "stoksuz_firma_gun": 18.016666666666666
+   },
+   {
+    "stok_gun": 443.36,
+    "stoksuz_firma_gun": 20.56
+   },
+   {
+    "stok_gun": 469.93666666666667,
+    "stoksuz_firma_gun": 17.433333333333334
+   },
+   {
+    "stok_gun": 457.23333333333335,
+    "stoksuz_firma_gun": 18.28
+   },
+   {
+    "stok_gun": 451.46666666666664,
+    "stoksuz_firma_gun": 19.133333333333333
+   },
+   {
+    "stok_gun": 332.62666666666667,
+    "stoksuz_firma_gun": 51.903333333333336
+   },
+   {
+    "stok_gun": 549.28,
+    "stoksuz_firma_gun": 10.45
+   },
+   {
+    "stok_gun": 544.78,
+    "stoksuz_firma_gun": 10.286666666666667
+   },
+   {
+    "stok_gun": 539.1566666666666,
+    "stoksuz_firma_gun": 10.846666666666666
+   },
+   {
+    "stok_gun": 443.52,
+    "stoksuz_firma_gun": 20.526666666666667
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 452.42333333333335,
+    "stoksuz_firma_gun": 18.983333333333334
+   },
+   {
+    "stok_gun": 493.6,
+    "stoksuz_firma_gun": 14.886666666666667
+   },
+   {
+    "stok_gun": 457.8666666666667,
+    "stoksuz_firma_gun": 18.016666666666666
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 459.1933333333333,
+    "stoksuz_firma_gun": 17.913333333333334
+   },
+   {
+    "stok_gun": 457.8666666666667,
+    "stoksuz_firma_gun": 18.016666666666666
+   },
+   {
+    "stok_gun": 444.48333333333335,
+    "stoksuz_firma_gun": 20.456666666666667
+   },
+   {
+    "stok_gun": 453.08,
+    "stoksuz_firma_gun": 18.866666666666667
+   },
+   {
+    "stok_gun": 490.48,
+    "stoksuz_firma_gun": 15.3
+   }
+  ],
+  "MAPPO_ctde": [
+   {
+    "stok_gun": 500.49333333333334,
+    "stoksuz_firma_gun": 16.03
+   },
+   {
+    "stok_gun": 439.24,
+    "stoksuz_firma_gun": 21.79
+   },
+   {
+    "stok_gun": 477.1066666666667,
+    "stoksuz_firma_gun": 17.11
+   },
+   {
+    "stok_gun": 457.84,
+    "stoksuz_firma_gun": 18.023333333333333
+   },
+   {
+    "stok_gun": 457.4266666666667,
+    "stoksuz_firma_gun": 18.10333333333333
+   },
+   {
+    "stok_gun": 487.3333333333333,
+    "stoksuz_firma_gun": 15.473333333333333
+   },
+   {
+    "stok_gun": 457.88,
+    "stoksuz_firma_gun": 18.016666666666666
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 457.84,
+    "stoksuz_firma_gun": 18.023333333333333
+   },
+   {
+    "stok_gun": 457.4266666666667,
+    "stoksuz_firma_gun": 18.10333333333333
+   },
+   {
+    "stok_gun": 443.44,
+    "stoksuz_firma_gun": 20.54
+   },
+   {
+    "stok_gun": 453.2,
+    "stoksuz_firma_gun": 18.866666666666667
+   },
+   {
+    "stok_gun": 457.4266666666667,
+    "stoksuz_firma_gun": 18.10333333333333
+   },
+   {
+    "stok_gun": 484.48,
+    "stoksuz_firma_gun": 15.973333333333333
+   },
+   {
+    "stok_gun": 457.4266666666667,
+    "stoksuz_firma_gun": 18.10333333333333
+   },
+   {
+    "stok_gun": 491.42,
+    "stoksuz_firma_gun": 15.81
+   },
+   {
+    "stok_gun": 544.87,
+    "stoksuz_firma_gun": 10.08
+   },
+   {
+    "stok_gun": 505.52666666666664,
+    "stoksuz_firma_gun": 15.796666666666667
+   },
+   {
+    "stok_gun": 457.88,
+    "stoksuz_firma_gun": 18.016666666666666
+   },
+   {
+    "stok_gun": 457.88,
+    "stoksuz_firma_gun": 18.016666666666666
+   },
+   {
+    "stok_gun": 487.82666666666665,
+    "stoksuz_firma_gun": 15.84
+   },
+   {
+    "stok_gun": 469.45666666666665,
+    "stoksuz_firma_gun": 17.126666666666665
+   },
+   {
+    "stok_gun": 457.88,
+    "stoksuz_firma_gun": 18.016666666666666
+   },
+   {
+    "stok_gun": 890.7633333333333,
+    "stoksuz_firma_gun": 1.2866666666666666
+   },
+   {
+    "stok_gun": 457.88,
+    "stoksuz_firma_gun": 18.016666666666666
+   },
+   {
+    "stok_gun": 463.25333333333333,
+    "stoksuz_firma_gun": 17.726666666666667
+   },
+   {
+    "stok_gun": 447.29333333333335,
+    "stoksuz_firma_gun": 19.856666666666666
+   },
+   {
+    "stok_gun": 483.22333333333336,
+    "stoksuz_firma_gun": 15.923333333333334
+   },
+   {
+    "stok_gun": 439.38666666666666,
+    "stoksuz_firma_gun": 21.753333333333334
+   }
+  ]
+ },
+ "ozet": {
+  "B0_noop": {
+   "stok_gun": 145.86,
+   "stoksuz_firma_gun": 142.83,
+   "n_model": 1
+  },
+  "B1_kural": {
+   "stok_gun": 959.27,
+   "stoksuz_firma_gun": 0.07333333333333333,
+   "n_model": 1
+  },
+  "B2_greedy_substitute": {
+   "stok_gun": 959.27,
+   "stoksuz_firma_gun": 0.07333333333333333,
+   "n_model": 1
+  },
+  "B4_central": {
+   "stok_gun": 519.1366666666667,
+   "stoksuz_firma_gun": 25.266000000000002,
+   "n_model": 30
+  },
+  "B5_esik_ikame": {
+   "stok_gun": 506.02666666666664,
+   "stoksuz_firma_gun": 15.716666666666667,
+   "n_model": 1
+  },
+  "B6_esik_hiyerarsi": {
+   "stok_gun": 506.02666666666664,
+   "stoksuz_firma_gun": 15.716666666666667,
+   "n_model": 1
+  },
+  "IPPO_ctrl": {
+   "stok_gun": 442.80022222222226,
+   "stoksuz_firma_gun": 21.639777777777777,
+   "n_model": 30
+  },
+  "IPPO_local": {
+   "stok_gun": 463.30844444444443,
+   "stoksuz_firma_gun": 18.06555555555555,
+   "n_model": 30
+  },
+  "IPPO_shared": {
+   "stok_gun": 453.4736666666667,
+   "stoksuz_firma_gun": 22.040444444444447,
+   "n_model": 30
+  },
+  "MAPPO_ctde": {
+   "stok_gun": 480.9993333333333,
+   "stoksuz_firma_gun": 17.220222222222226,
+   "n_model": 30
+  }
+ }
+}

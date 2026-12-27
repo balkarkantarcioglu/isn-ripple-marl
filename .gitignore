@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Deney çıktıları. Eğitilmiş modeller ve günlük kayıtlar boyutları nedeniyle depoya girmez.
+data/campaign/**
+!data/campaign/*/
+!data/campaign/g10/summary.parquet
+!data/campaign/g11t/summary.parquet
+!data/campaign/g11bt/summary.parquet
+!data/campaign/g11v/summary.parquet
+*.log
+*.ckpt
+*.pt
+
+# Düzenleyici ve işletim sistemi
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Doğrulama programının yazdığı raporlar
+data/reports/dp_daily.*
+data/reports/oracle_bounds.*
+data/reports/oracle_env_daily_deterministic.*

@@ -1,0 +1,78 @@
+{
+ "deney": "g9",
+ "makine": {
+  "platform": "Windows",
+  "python": "3.11.15",
+  "torch_threads": 1
+ },
+ "senaryo": "emp",
+ "serbest_dp_olay_sirasi": "ortam",
+ "satirlar": [
+  {
+   "yontem": "DP-RL (firma başına)",
+   "cozme_s": 0.0757105000084266,
+   "bolum_s": 0.008180200005881488,
+   "n_durum": 7163
+  },
+  {
+   "yontem": "Serbest DP (firma başına)",
+   "cozme_s": 1.3592483999964315,
+   "bolum_s": 0.0010519999777898192,
+   "n_durum": 114897
+  },
+  {
+   "yontem": "Planlayıcı (MILP), gerçekleşme başına",
+   "cozme_s": 0.13399365000077523,
+   "cozme_s_min": 0.11622450000140816,
+   "cozme_s_max": 0.1863215999910608,
+   "n_gerceklesme": 10,
+   "not": "300 gerçekleşme için toplam ≈ 40 s"
+  },
+  {
+   "yontem": "Ortak DP-RL (hard1)",
+   "cozme_s": 142.6031040000089,
+   "n_durum": 228943560
+  },
+  {
+   "yontem": "Ortak serbest DP (hard1)",
+   "cozme_s": 3.547070500004338,
+   "n_durum": 3260950
+  },
+  {
+   "yontem": "IPPO_local (eğitim, kampanya kaydı)",
+   "n_model": 100,
+   "egitim_s_medyan": 630.5,
+   "egitim_s_min": 585.2,
+   "egitim_s_max": 655.4,
+   "not": "On iki eğitim aynı anda çalışırken ölçüldü, tek başına daha kısa sürebilir",
+   "bolum_s": 0.11164909998478834
+  },
+  {
+   "yontem": "IPPO_shared (eğitim, kampanya kaydı)",
+   "n_model": 100,
+   "egitim_s_medyan": 624.8499999999999,
+   "egitim_s_min": 585.5,
+   "egitim_s_max": 661.9,
+   "not": "On iki eğitim aynı anda çalışırken ölçüldü, tek başına daha kısa sürebilir",
+   "bolum_s": 0.11900614999467507
+  },
+  {
+   "yontem": "MAPPO_ctde (eğitim, kampanya kaydı)",
+   "n_model": 100,
+   "egitim_s_medyan": 203.1,
+   "egitim_s_min": 188.3,
+   "egitim_s_max": 226.9,
+   "not": "On iki eğitim aynı anda çalışırken ölçüldü, tek başına daha kısa sürebilir",
+   "bolum_s": 0.023580799999763258
+  },
+  {
+   "yontem": "B4_central (eğitim, kampanya kaydı)",
+   "n_model": 100,
+   "egitim_s_medyan": 1557.0500000000002,
+   "egitim_s_min": 1467.1,
+   "egitim_s_max": 1724.3,
+   "not": "On iki eğitim aynı anda çalışırken ölçüldü, tek başına daha kısa sürebilir",
+   "bolum_s": 0.06173529999796301
+  }
+ ]
+}

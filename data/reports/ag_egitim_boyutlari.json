@@ -1,0 +1,132 @@
+{
+ "spec": "g9.yaml",
+ "boyut": {
+  "emp": {
+   "merkezi": {
+    "girdi": 44,
+    "eylem": [
+     2,
+     2,
+     2
+    ],
+    "politika": 7430,
+    "deger": 7105
+   },
+   "ippo_local": {
+    "girdi": 19,
+    "eylem": 2,
+    "ajan": 3,
+    "politika": 5570,
+    "deger": 5505
+   },
+   "mappo": {
+    "girdi": 19,
+    "kritik_girdi": 57,
+    "eylem": 2,
+    "politika": 5570,
+    "deger": 7937
+   },
+   "ippo_shared": {
+    "girdi": 21,
+    "eylem": 2,
+    "ajan": 3,
+    "politika": 5698,
+    "deger": 5633
+   }
+  },
+  "hard1": {
+   "merkezi": {
+    "girdi": 45,
+    "eylem": [
+     2,
+     2,
+     2
+    ],
+    "politika": 7494,
+    "deger": 7169
+   },
+   "ippo_local": {
+    "girdi": 20,
+    "eylem": 2,
+    "ajan": 3,
+    "politika": 5634,
+    "deger": 5569
+   },
+   "mappo": {
+    "girdi": 20,
+    "kritik_girdi": 60,
+    "eylem": 2,
+    "politika": 5634,
+    "deger": 8129
+   },
+   "ippo_shared": {
+    "girdi": 22,
+    "eylem": 2,
+    "ajan": 3,
+    "politika": 5762,
+    "deger": 5697
+   }
+  }
+ },
+ "butce": {
+  "merkezi": {
+   "guncelleme": 293,
+   "ortam_gunu": 600064,
+   "bolum_tam": 5000,
+   "gradyan": 93760
+  },
+  "ippo": {
+   "guncelleme": 98,
+   "ortam_gunu": 200704,
+   "bolum_tam": 1672,
+   "gradyan": 94080
+  },
+  "mappo": {
+   "guncelleme": 97,
+   "ortam_gunu": 198656,
+   "bolum_tam": 1649,
+   "gradyan": 970
+  },
+  "tur": {
+   "tam_bolum": 17,
+   "artik_gun": 8
+  }
+ },
+ "kayit": {
+  "egri_uzunlugu": {
+   "IPPO_shared": [
+    1672
+   ],
+   "B4_central": [
+    5000
+   ],
+   "IPPO_local": [
+    1672
+   ],
+   "MAPPO_ctde": [
+    1649
+   ]
+  },
+  "medyan_sure_dk": {
+   "b4": 26.38,
+   "ippo": 10.64,
+   "mappo": 3.44
+  },
+  "is_sayisi": {
+   "b4": 1140,
+   "ippo": 2280,
+   "mappo": 1140
+  }
+ },
+ "tavan": {
+  "det_firma_basina": {
+   "10,4": 689.4,
+   "8,3": 689.4,
+   "14,6": 689.4
+  },
+  "hard1_det_ortak": {
+   "10,4": 1463.0,
+   "30,10": 1455.0
+  }
+ }
+}

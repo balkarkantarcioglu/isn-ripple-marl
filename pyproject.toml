@@ -1,0 +1,58 @@
+[project]
+name = "isn-ripple-marl"
+version = "0.1.0"
+description = "İç içe geçmiş tedarik ağlarında dalgalanma etkisine karşı iş birliği: simülasyon, kesin çözümler ve çok ajanlı pekiştirmeli öğrenme"
+authors = [{ name = "Balkar Kantarcıoğlu" }]
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = { text = "MIT" }
+
+dependencies = [
+    "simpy>=4.1",
+    "pyyaml>=6.0",
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "pyarrow>=15",
+    "pydantic>=2.6",
+    "pulp>=3.3.2,<4",  # PuLP 4 bu kodla uyumlu değil
+]
+
+[project.optional-dependencies]
+# Öğrenen ajanların eğitimi
+rl = [
+    "gymnasium>=0.29",
+    "stable-baselines3>=2.3",
+    "torch>=2.2",
+    "pettingzoo>=1.24",
+    "supersuit>=3.9",
+]
+# Sonuçların analizi
+analysis = [
+    "scipy>=1.12",
+]
+# Testler
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.4",
+    "mypy>=1.10",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/isn_ripple"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+addopts = "-v -s"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests", "experiments", "scripts"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

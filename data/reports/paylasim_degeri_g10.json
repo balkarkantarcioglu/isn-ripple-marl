@@ -1,0 +1,114 @@
+{
+ "det": {
+  "kisitli": false,
+  "n": 1,
+  "paylasimli_ort": 689.4,
+  "paylasimsiz_ort": 689.4,
+  "fark_ort": 0.0,
+  "fark_max": 0.0,
+  "fark_pozitif_gerceklesme": 0,
+  "paylasilan_birim_ort": 0.0,
+  "durumlar": [
+   "Optimal"
+  ],
+  "sure_s": 0.2
+ },
+ "emp": {
+  "kisitli": false,
+  "n": 300,
+  "paylasimli_ort": 662.322,
+  "paylasimsiz_ort": 662.322,
+  "fark_ort": 0.0,
+  "fark_max": 0.0,
+  "fark_pozitif_gerceklesme": 0,
+  "paylasilan_birim_ort": 0.0,
+  "durumlar": [
+   "Optimal"
+  ],
+  "sure_s": 62.9
+ },
+ "emp_kisitli": {
+  "kisitli": true,
+  "n": 100,
+  "paylasimli_ort": 662.55,
+  "paylasimsiz_ort": 662.55,
+  "fark_ort": 0.0,
+  "fark_max": 0.0,
+  "fark_pozitif_gerceklesme": 0,
+  "paylasilan_birim_ort": 6.51,
+  "durumlar": [
+   "Optimal"
+  ],
+  "sure_s": 26.0
+ },
+ "poisson": {
+  "kisitli": false,
+  "n": 300,
+  "paylasimli_ort": 716.706,
+  "paylasimsiz_ort": 716.706,
+  "fark_ort": 0.0,
+  "fark_max": 0.0,
+  "fark_pozitif_gerceklesme": 0,
+  "paylasilan_birim_ort": 0.07,
+  "durumlar": [
+   "Optimal"
+  ],
+  "sure_s": 64.5
+ },
+ "partial": {
+  "kisitli": false,
+  "n": 300,
+  "paylasimli_ort": 662.322,
+  "paylasimsiz_ort": 662.322,
+  "fark_ort": 0.0,
+  "fark_max": 0.0,
+  "fark_pozitif_gerceklesme": 0,
+  "paylasilan_birim_ort": 0.0,
+  "durumlar": [
+   "Optimal"
+  ],
+  "sure_s": 63.8
+ },
+ "hard1": {
+  "kisitli": false,
+  "n": 300,
+  "paylasimli_ort": 2464.4233,
+  "paylasimsiz_ort": 2464.4233,
+  "fark_ort": 0.0,
+  "fark_max": 0.0,
+  "fark_pozitif_gerceklesme": 0,
+  "paylasilan_birim_ort": 99.92,
+  "durumlar": [
+   "Optimal"
+  ],
+  "sure_s": 66.7
+ },
+ "hard2": {
+  "kisitli": false,
+  "n": 300,
+  "paylasimli_ort": 1854.9567,
+  "paylasimsiz_ort": 1854.9567,
+  "fark_ort": 0.0,
+  "fark_max": 0.0,
+  "fark_pozitif_gerceklesme": 0,
+  "paylasilan_birim_ort": 60.8933,
+  "durumlar": [
+   "Optimal"
+  ],
+  "sure_s": 65.5
+ },
+ "hard3": {
+  "kisitli": false,
+  "n": 300,
+  "paylasimli_ort": 1264.9227,
+  "paylasimsiz_ort": 1264.9227,
+  "fark_ort": 0.0,
+  "fark_max": 0.0,
+  "fark_pozitif_gerceklesme": 0,
+  "paylasilan_birim_ort": 28.0267,
+  "durumlar": [
+   "Optimal"
+  ],
+  "sure_s": 64.8
+ }
+}

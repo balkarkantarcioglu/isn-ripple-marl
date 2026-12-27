@@ -1,0 +1,86 @@
+{
+ "uretici": "experiments/hipotez_sinama.py",
+ "sonuc": [
+  {
+   "senaryo": "hard1",
+   "simetrik": {
+    "esik": [
+     6,
+     6,
+     6
+    ],
+    "maliyet": 2351.26,
+    "kayit": 2351.26,
+    "istek": 45.12,
+    "bos_pay": 0.5797,
+    "teslim": 18.97
+   },
+   "firmaya_ozgu": {
+    "esik": [
+     1,
+     4,
+     6
+    ],
+    "maliyet": 2340.99,
+    "kayit": 2340.99,
+    "istek": 35.74,
+    "bos_pay": 0.5008,
+    "teslim": 17.84
+   }
+  },
+  {
+   "senaryo": "hard2",
+   "simetrik": {
+    "esik": [
+     2,
+     2,
+     2
+    ],
+    "maliyet": 2181.92,
+    "kayit": 2181.92,
+    "istek": 29.11,
+    "bos_pay": 0.4896,
+    "teslim": 29.71
+   },
+   "firmaya_ozgu": {
+    "esik": [
+     1,
+     2,
+     4
+    ],
+    "maliyet": 2151.15,
+    "kayit": 2151.15,
+    "istek": 28.26,
+    "bos_pay": 0.4218,
+    "teslim": 32.68
+   }
+  },
+  {
+   "senaryo": "hard3",
+   "simetrik": {
+    "esik": [
+     2,
+     2,
+     2
+    ],
+    "maliyet": 2063.45,
+    "kayit": 2063.45,
+    "istek": 24.7,
+    "bos_pay": 0.418,
+    "teslim": 43.13
+   },
+   "firmaya_ozgu": {
+    "esik": [
+     2,
+     3,
+     6
+    ],
+    "maliyet": 2031.72,
+    "kayit": 2031.72,
+    "istek": 32.06,
+    "bos_pay": 0.3817,
+    "teslim": 51.72
+   }
+  }
+ ]
+}

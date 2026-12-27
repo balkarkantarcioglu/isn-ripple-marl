@@ -1,0 +1,81 @@
+{
+ "uretici": "experiments/bos_istek.py",
+ "senaryo": "hard3",
+ "politikalar": {
+  "g11t/B5_esik_ikame": {
+   "model": 1,
+   "maliyet": 2063.4493,
+   "istek": 24.7033,
+   "bos_pay": 0.418,
+   "teslim": 43.13
+  },
+  "g11t/B2_greedy_substitute": {
+   "model": 1,
+   "maliyet": 2109.2567,
+   "istek": 42.8567,
+   "bos_pay": 0.3873,
+   "teslim": 52.1
+  },
+  "g11t/B4_central": {
+   "model": 30,
+   "maliyet": 2026.6959,
+   "istek": 34.002,
+   "bos_pay": 0.3206,
+   "teslim": 54.9407
+  },
+  "g11t/IPPO_local": {
+   "model": 30,
+   "maliyet": 2091.9477,
+   "istek": 34.4346,
+   "bos_pay": 0.372,
+   "teslim": 47.3681
+  },
+  "g11t/IPPO_shared": {
+   "model": 30,
+   "maliyet": 2080.0682,
+   "istek": 35.8682,
+   "bos_pay": 0.3718,
+   "teslim": 48.8152
+  },
+  "g11t/MAPPO_ctde": {
+   "model": 30,
+   "maliyet": 2095.7897,
+   "istek": 33.3817,
+   "bos_pay": 0.377,
+   "teslim": 47.7962
+  },
+  "g11bt/IPPO_local": {
+   "model": 30,
+   "maliyet": 2018.6854,
+   "istek": 35.9336,
+   "bos_pay": 0.3015,
+   "teslim": 52.649
+  },
+  "g11bt/IPPO_shared": {
+   "model": 30,
+   "maliyet": 2007.0613,
+   "istek": 29.7004,
+   "bos_pay": 0.2591,
+   "teslim": 51.0849
+  },
+  "g11bt/IPPO_ctrl": {
+   "model": 30,
+   "maliyet": 2021.9883,
+   "istek": 32.1864,
+   "bos_pay": 0.2808,
+   "teslim": 51.3191
+  }
+ },
+ "gozlem_farki": {
+  "IPPO_local": {
+   "fark": -0.0705,
+   "alt": -0.1068,
+   "ust": -0.0337
+  },
+  "IPPO_shared": {
+   "fark": -0.1127,
+   "alt": -0.1489,
+   "ust": -0.0713
+  }
+ }
+}

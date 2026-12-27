@@ -1,0 +1,29 @@
+{
+ "uretici": "experiments/hipotez_sinama.py",
+ "sonuc": [
+  {
+   "senaryo": "emp",
+   "toplam": 2229.54,
+   "tasima": 2129.01,
+   "kayip": 0.05,
+   "ikame_bedeli": 99.9,
+   "yasayabilirlik": 0.59
+  },
+  {
+   "senaryo": "tta14",
+   "toplam": 2176.83,
+   "tasima": 1962.48,
+   "kayip": 22.12,
+   "ikame_bedeli": 91.07,
+   "yasayabilirlik": 101.17
+  },
+  {
+   "senaryo": "tta28",
+   "toplam": 2294.76,
+   "tasima": 1710.24,
+   "kayip": 80.35,
+   "ikame_bedeli": 70.38,
+   "yasayabilirlik": 433.79
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "uretici": "scripts/g11_ikinci_protokol.py",
+ "n_secim": 5,
+ "bootstrap": 2000,
+ "tohum": 20261127,
+ "senaryolar": {
+  "emp": {
+   "B4_central": {
+    "secim5_ort": 1952.53,
+    "secim5_alt": 1931.63,
+    "secim5_ust": 2003.9,
+    "model30_ort": 1998.21,
+    "secim30_tohum": 10,
+    "secim30_sinama": 1931.63,
+    "sinama_en_iyi": 1931.63,
+    "n_model": 30
+   },
+   "IPPO_ctrl": {
+    "secim5_ort": 1866.91,
+    "secim5_alt": 1866.49,
+    "secim5_ust": 1871.15,
+    "model30_ort": 1880.99,
+    "secim30_tohum": 18,
+    "secim30_sinama": 1866.49,
+    "sinama_en_iyi": 1866.49,
+    "n_model": 30
+   },
+   "IPPO_local": {
+    "secim5_ort": 1867.32,
+    "secim5_alt": 1866.49,
+    "secim5_ust": 1871.19,
+    "model30_ort": 1872.18,
+    "secim30_tohum": 18,
+    "secim30_sinama": 1868.79,
+    "sinama_en_iyi": 1866.49,
+    "n_model": 30
+   },
+   "IPPO_shared": {
+    "secim5_ort": 1867.1,
+    "secim5_alt": 1866.48,
+    "secim5_ust": 1871.15,
+    "model30_ort": 1897.51,
+    "secim30_tohum": 3,
+    "secim30_sinama": 1866.48,
+    "sinama_en_iyi": 1866.48,
+    "n_model": 30
+   },
+   "MAPPO_ctde": {
+    "secim5_ort": 1867.0,
+    "secim5_alt": 1866.49,
+    "secim5_ust": 1872.06,
+    "model30_ort": 1883.6,
+    "secim30_tohum": 3,
+    "secim30_sinama": 1866.49,
+    "sinama_en_iyi": 1866.49,
+    "n_model": 30
+   }
+  },
+  "hard1": {
+   "B4_central": {
+    "secim5_ort": 2306.32,
+    "secim5_alt": 2294.79,
+    "secim5_ust": 2334.18,
+    "model30_ort": 2335.84,
+    "secim30_tohum": 23,
+    "secim30_sinama": 2294.79,
+    "sinama_en_iyi": 2294.79,
+    "n_model": 30
+   },
+   "IPPO_ctrl": {
+    "secim5_ort": 2333.36,
+    "secim5_alt": 2317.95,
+    "secim5_ust": 2356.26,
+    "model30_ort": 2386.13,
+    "secim30_tohum": 29,
+    "secim30_sinama": 2317.95,
+    "sinama_en_iyi": 2317.95,
+    "n_model": 30
+   },
+   "IPPO_local": {
+    "secim5_ort": 2339.23,
+    "secim5_alt": 2320.47,
+    "secim5_ust": 2354.61,
+    "model30_ort": 2399.71,
+    "secim30_tohum": 25,
+    "secim30_sinama": 2331.48,
+    "sinama_en_iyi": 2320.47,
+    "n_model": 30
+   },
+   "IPPO_shared": {
+    "secim5_ort": 2342.66,
+    "secim5_alt": 2328.83,
+    "secim5_ust": 2351.23,
+    "model30_ort": 2388.03,
+    "secim30_tohum": 7,
+    "secim30_sinama": 2331.99,
+    "sinama_en_iyi": 2328.83,
+    "n_model": 30
+   },
+   "MAPPO_ctde": {
+    "secim5_ort": 2325.59,
+    "secim5_alt": 2292.14,
+    "secim5_ust": 2371.65,
+    "model30_ort": 2409.36,
+    "secim30_tohum": 10,
+    "secim30_sinama": 2292.14,
+    "sinama_en_iyi": 2292.14,
+    "n_model": 30
+   }
+  },
+  "hard2": {
+   "B4_central": {
+    "secim5_ort": 2090.94,
+    "secim5_alt": 2083.86,
+    "secim5_ust": 2103.09,
+    "model30_ort": 2111.21,
+    "secim30_tohum": 24,
+    "secim30_sinama": 2084.1,
+    "sinama_en_iyi": 2083.86,
+    "n_model": 30
+   },
+   "IPPO_ctrl": {
+    "secim5_ort": 2150.83,
+    "secim5_alt": 2102.93,
+    "secim5_ust": 2212.81,
+    "model30_ort": 2211.03,
+    "secim30_tohum": 26,
+    "secim30_sinama": 2102.93,
+    "sinama_en_iyi": 2102.93,
+    "n_model": 30
+   },
+   "IPPO_local": {
+    "secim5_ort": 2142.3,
+    "secim5_alt": 2120.65,
+    "secim5_ust": 2189.96,
+    "model30_ort": 2199.06,
+    "secim30_tohum": 27,
+    "secim30_sinama": 2121.13,
+    "sinama_en_iyi": 2120.65,
+    "n_model": 30
+   },
+   "IPPO_shared": {
+    "secim5_ort": 2153.08,
+    "secim5_alt": 2119.18,
+    "secim5_ust": 2191.59,
+    "model30_ort": 2188.16,
+    "secim30_tohum": 29,
+    "secim30_sinama": 2119.18,
+    "sinama_en_iyi": 2119.18,
+    "n_model": 30
+   },
+   "MAPPO_ctde": {
+    "secim5_ort": 2166.88,
+    "secim5_alt": 2107.08,
+    "secim5_ust": 2213.53,
+    "model30_ort": 2210.31,
+    "secim30_tohum": 21,
+    "secim30_sinama": 2107.08,
+    "sinama_en_iyi": 2107.08,
+    "n_model": 30
+   }
+  },
+  "hard3": {
+   "B4_central": {
+    "secim5_ort": 2009.17,
+    "secim5_alt": 1997.81,
+    "secim5_ust": 2027.56,
+    "model30_ort": 2026.7,
+    "secim30_tohum": 18,
+    "secim30_sinama": 2006.1,
+    "sinama_en_iyi": 1997.81,
+    "n_model": 30
+   },
+   "IPPO_ctrl": {
+    "secim5_ort": 2042.4,
+    "secim5_alt": 2013.68,
+    "secim5_ust": 2089.97,
+    "model30_ort": 2082.3,
+    "secim30_tohum": 6,
+    "secim30_sinama": 2013.68,
+    "sinama_en_iyi": 2013.68,
+    "n_model": 30
+   },
+   "IPPO_local": {
+    "secim5_ort": 2033.82,
+    "secim5_alt": 1963.55,
+    "secim5_ust": 2097.83,
+    "model30_ort": 2091.95,
+    "secim30_tohum": 26,
+    "secim30_sinama": 1963.55,
+    "sinama_en_iyi": 1963.55,
+    "n_model": 30
+   },
+   "IPPO_shared": {
+    "secim5_ort": 2048.95,
+    "secim5_alt": 2019.64,
+    "secim5_ust": 2085.95,
+    "model30_ort": 2080.07,
+    "secim30_tohum": 6,
+    "secim30_sinama": 2019.64,
+    "sinama_en_iyi": 2019.64,
+    "n_model": 30
+   },
+   "MAPPO_ctde": {
+    "secim5_ort": 2045.93,
+    "secim5_alt": 2027.21,
+    "secim5_ust": 2085.55,
+    "model30_ort": 2095.79,
+    "secim30_tohum": 18,
+    "secim30_sinama": 2032.72,
+    "sinama_en_iyi": 2027.21,
+    "n_model": 30
+   }
+  }
+ }
+}

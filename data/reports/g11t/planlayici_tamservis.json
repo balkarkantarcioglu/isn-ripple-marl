@@ -1,0 +1,22 @@
+{
+ "uretici": "scripts/g11t_planlayici_tamservis.py",
+ "kampanya": "data/campaign/g11t",
+ "senaryo": "emp",
+ "kaynak": "summary.parquet oracle satırları: cost (en düşük maliyet), cost_tamservis (force_full=True); experiments/run_campaign.py run_exact",
+ "n_gerceklesme": 300,
+ "cekilis": [
+  700000,
+  700299
+ ],
+ "planlayici_ort": 663.4093333333334,
+ "planlayici_tamservis_ort": 665.0160000000001,
+ "durum": {
+  "Optimal": 300
+ },
+ "durum_tamservis": {
+  "Optimal": 300
+ },
+ "tamservis_eksi_planlayici_ort": 1.6066666666666667,
+ "serbest_dp_ort": 1041.6080000000002,
+ "serbest_dp_eksi_tamservis": 376.5920000000001
+}

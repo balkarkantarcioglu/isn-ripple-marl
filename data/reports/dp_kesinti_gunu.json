@@ -1,0 +1,41 @@
+{
+  "spec": "configs/campaign/g9.yaml",
+  "senaryolar": {
+    "det": {
+      "stochasticity": "deterministic",
+      "kesinti_baslangici": 58,
+      "pencere_kesinti_gunu": [
+        58,
+        118
+      ],
+      "pencere_ertesi": [
+        59,
+        118
+      ],
+      "serbest_dp_kesinti_gunu": 689.4,
+      "serbest_dp_ertesi_gunden": 689.4,
+      "fark": 0.0,
+      "serbest_dp_ortam_sirasi": 689.4,
+      "serbest_dp_ortam_sirasi_ertesi_gunden": 689.4,
+      "fark_ortam_sirasi": 0.0
+    },
+    "emp": {
+      "stochasticity": "empirical",
+      "kesinti_baslangici": 58,
+      "pencere_kesinti_gunu": [
+        58,
+        118
+      ],
+      "pencere_ertesi": [
+        59,
+        118
+      ],
+      "serbest_dp_kesinti_gunu": 1080.3678,
+      "serbest_dp_ertesi_gunden": 1082.1078,
+      "fark": 1.74,
+      "serbest_dp_ortam_sirasi": 1044.4953,
+      "serbest_dp_ortam_sirasi_ertesi_gunden": 1046.8599,
+      "fark_ortam_sirasi": 2.3646
+    }
+  }
+}

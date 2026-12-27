@@ -1,0 +1,44 @@
+{
+ "det": {
+  "kisitli": false,
+  "n": 1,
+  "paylasimli_ort": 689.4,
+  "paylasimsiz_ort": 689.4,
+  "fark_ort": 0.0,
+  "fark_max": 0.0,
+  "fark_pozitif_gerceklesme": 0,
+  "paylasilan_birim_ort": 0.0,
+  "durumlar": [
+   "Optimal"
+  ],
+  "sure_s": 0.3
+ },
+ "emp": {
+  "kisitli": false,
+  "n": 300,
+  "paylasimli_ort": 662.322,
+  "paylasimsiz_ort": 662.322,
+  "fark_ort": 0.0,
+  "fark_max": 0.0,
+  "fark_pozitif_gerceklesme": 0,
+  "paylasilan_birim_ort": 0.0,
+  "durumlar": [
+   "Optimal"
+  ],
+  "sure_s": 73.9
+ },
+ "emp_kisitli": {
+  "kisitli": true,
+  "n": 100,
+  "paylasimli_ort": 662.55,
+  "paylasimsiz_ort": 662.55,
+  "fark_ort": 0.0,
+  "fark_max": 0.0,
+  "fark_pozitif_gerceklesme": 0,
+  "paylasilan_birim_ort": 6.44,
+  "durumlar": [
+   "Optimal"
+  ],
+  "sure_s": 31.5
+ }
+}

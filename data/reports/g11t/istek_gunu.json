@@ -1,0 +1,72 @@
+{
+ "uretici": "experiments/istek_gunu.py",
+ "senaryo": "emp",
+ "kisitli_dp_maliyet": 1865.6,
+ "politikalar": {
+  "kisitli_dp": {
+   "istek": 15.95,
+   "miktar": 63.8,
+   "siparis_gununde_varan_pay": 0.716
+  },
+  "B2_greedy_substitute": {
+   "istek": 38.24,
+   "miktar": 87.5167,
+   "siparis_gununde_varan_pay": 0.0719,
+   "model": 1,
+   "pay_en_dusuk": 0.0719,
+   "pay_en_yuksek": 0.0719,
+   "ilk_istek_dp_ile_ayni_gun": 0.0,
+   "ilk_istek_kuraldan_bir_gun_gec": 0.0
+  },
+  "B5_esik_ikame": {
+   "istek": 17.8633,
+   "miktar": 71.4533,
+   "siparis_gununde_varan_pay": 0.0,
+   "model": 1,
+   "pay_en_dusuk": 0.0,
+   "pay_en_yuksek": 0.0,
+   "ilk_istek_dp_ile_ayni_gun": 0.2733,
+   "ilk_istek_kuraldan_bir_gun_gec": 0.0
+  },
+  "B4_central": {
+   "istek": 19.1614,
+   "miktar": 66.8292,
+   "siparis_gununde_varan_pay": 0.2813,
+   "model": 30,
+   "pay_en_dusuk": 0.0884,
+   "pay_en_yuksek": 0.499,
+   "ilk_istek_dp_ile_ayni_gun": 0.1591,
+   "ilk_istek_kuraldan_bir_gun_gec": 0.0986
+  },
+  "IPPO_local": {
+   "istek": 17.2993,
+   "miktar": 69.1973,
+   "siparis_gununde_varan_pay": 0.7595,
+   "model": 30,
+   "pay_en_dusuk": 0.0,
+   "pay_en_yuksek": 0.9304,
+   "ilk_istek_dp_ile_ayni_gun": 0.8856,
+   "ilk_istek_kuraldan_bir_gun_gec": 0.7636
+  },
+  "IPPO_shared": {
+   "istek": 16.7758,
+   "miktar": 67.0932,
+   "siparis_gununde_varan_pay": 0.7993,
+   "model": 30,
+   "pay_en_dusuk": 0.5264,
+   "pay_en_yuksek": 0.9918,
+   "ilk_istek_dp_ile_ayni_gun": 0.8905,
+   "ilk_istek_kuraldan_bir_gun_gec": 0.753
+  },
+  "MAPPO_ctde": {
+   "istek": 17.9748,
+   "miktar": 70.1443,
+   "siparis_gununde_varan_pay": 0.7029,
+   "model": 30,
+   "pay_en_dusuk": 0.0,
+   "pay_en_yuksek": 0.9264,
+   "ilk_istek_dp_ile_ayni_gun": 0.855,
+   "ilk_istek_kuraldan_bir_gun_gec": 0.7187
+  }
+ }
+}

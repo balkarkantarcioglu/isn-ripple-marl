@@ -1,0 +1,102 @@
+{
+  "config": "baseline.yaml",
+  "step_days": 3,
+  "grid": [
+    {
+      "lambda": 0,
+      "B0_cost": 1734.0,
+      "B0_df": 78,
+      "B2_cost": 2404.8,
+      "B2_df": 114,
+      "ikame_daha_dusuk_maliyetli": false
+    },
+    {
+      "lambda": 1,
+      "B0_cost": 1860.0,
+      "B0_df": 78,
+      "B2_cost": 2404.8,
+      "B2_df": 114,
+      "ikame_daha_dusuk_maliyetli": false
+    },
+    {
+      "lambda": 2,
+      "B0_cost": 1986.0,
+      "B0_df": 78,
+      "B2_cost": 2404.8,
+      "B2_df": 114,
+      "ikame_daha_dusuk_maliyetli": false
+    },
+    {
+      "lambda": 3,
+      "B0_cost": 2112.0,
+      "B0_df": 78,
+      "B2_cost": 2404.8,
+      "B2_df": 114,
+      "ikame_daha_dusuk_maliyetli": false
+    },
+    {
+      "lambda": 4,
+      "B0_cost": 2238.0,
+      "B0_df": 78,
+      "B2_cost": 2404.8,
+      "B2_df": 114,
+      "ikame_daha_dusuk_maliyetli": false
+    },
+    {
+      "lambda": 5,
+      "B0_cost": 2364.0,
+      "B0_df": 78,
+      "B2_cost": 2404.8,
+      "B2_df": 114,
+      "ikame_daha_dusuk_maliyetli": false
+    },
+    {
+      "lambda": 6,
+      "B0_cost": 2490.0,
+      "B0_df": 78,
+      "B2_cost": 2404.8,
+      "B2_df": 114,
+      "ikame_daha_dusuk_maliyetli": true
+    },
+    {
+      "lambda": 7,
+      "B0_cost": 2616.0,
+      "B0_df": 78,
+      "B2_cost": 2404.8,
+      "B2_df": 114,
+      "ikame_daha_dusuk_maliyetli": true
+    },
+    {
+      "lambda": 8,
+      "B0_cost": 2742.0,
+      "B0_df": 78,
+      "B2_cost": 2404.8,
+      "B2_df": 114,
+      "ikame_daha_dusuk_maliyetli": true
+    },
+    {
+      "lambda": 9,
+      "B0_cost": 2868.0,
+      "B0_df": 78,
+      "B2_cost": 2404.8,
+      "B2_df": 114,
+      "ikame_daha_dusuk_maliyetli": true
+    },
+    {
+      "lambda": 10,
+      "B0_cost": 2994.0,
+      "B0_df": 78,
+      "B2_cost": 2404.8,
+      "B2_df": 114,
+      "ikame_daha_dusuk_maliyetli": true
+    }
+  ],
+  "B0_intercept": 1734.0,
+  "B0_slope_per_lambda": 126.0,
+  "B2_cost_const": 2404.8,
+  "linear_ok": true,
+  "B2_const_ok": true,
+  "crossover_lambda": 5.32,
+  "integer_threshold": 6,
+  "secilen_lambda": 8.0
+}

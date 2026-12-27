@@ -1,0 +1,510 @@
+{
+ "emp": {
+  "senaryo": "emp",
+  "lam": 8.0,
+  "uyum_suresi": 0,
+  "n": 300,
+  "iskontosuz": {
+   "ortam_ort": 1865.5999999999992,
+   "ortam_yg95": 5.397229809750942,
+   "kesin_beklenen": 1869.0073,
+   "ortam_model_en_buyuk_fark": 4.547473508864641e-13
+  },
+  "bekleme": {
+   "ortam_ort": 2687.6033333333335,
+   "kesin_beklenen": 2686.6109863523325
+  },
+  "gunluk_esitlik": {
+   "cekilis": 5,
+   "en_buyuk_gunluk_fark": 7.105427357601002e-15
+  },
+  "iskontolu": {
+   "0.99": {
+    "iskontolu_amac_degeri": 1188.5925,
+    "iskontosuz_politikanin_iskontolu_degeri": 1188.5925409354613,
+    "ortam_ort": 1865.5999999999992,
+    "ortam_yg95": 5.397229809750942,
+    "fark_ortam": 0.0,
+    "fark_ortam_yg95": 0.0,
+    "kesin_beklenen": 1869.0073462101986,
+    "fark_kesin": 0.0,
+    "fark_kesin_yuzde": 0.0,
+    "ortam_model_en_buyuk_fark": 4.547473508864641e-13,
+    "ikame_karari_farkli_durum": 4,
+    "ikame_karari_durum": [
+     298,
+     300
+    ],
+    "beklenen_istek_sayisi": [
+     15.923314184598677,
+     15.923314184598677
+    ]
+   },
+   "0.999": {
+    "iskontolu_amac_degeri": 1778.0696,
+    "iskontosuz_politikanin_iskontolu_degeri": 1778.0695575272928,
+    "ortam_ort": 1865.5999999999992,
+    "ortam_yg95": 5.397229809750942,
+    "fark_ortam": 0.0,
+    "fark_ortam_yg95": 0.0,
+    "kesin_beklenen": 1869.0073462101986,
+    "fark_kesin": 0.0,
+    "fark_kesin_yuzde": 0.0,
+    "ortam_model_en_buyuk_fark": 4.547473508864641e-13,
+    "ikame_karari_farkli_durum": 2,
+    "ikame_karari_durum": [
+     298,
+     298
+    ],
+    "beklenen_istek_sayisi": [
+     15.923314184598677,
+     15.923314184598677
+    ]
+   },
+   "0.95": {
+    "iskontolu_amac_degeri": 401.8485,
+    "iskontosuz_politikanin_iskontolu_degeri": 401.8485469845164,
+    "ortam_ort": 1865.5999999999992,
+    "ortam_yg95": 5.397229809750942,
+    "fark_ortam": 0.0,
+    "fark_ortam_yg95": 0.0,
+    "kesin_beklenen": 1869.0073462101986,
+    "fark_kesin": 0.0,
+    "fark_kesin_yuzde": 0.0,
+    "ortam_model_en_buyuk_fark": 4.547473508864641e-13,
+    "ikame_karari_farkli_durum": 5,
+    "ikame_karari_durum": [
+     298,
+     299
+    ],
+    "beklenen_istek_sayisi": [
+     15.923314184598677,
+     15.923314184598677
+    ]
+   },
+   "0.9": {
+    "iskontolu_amac_degeri": 210.1671,
+    "iskontosuz_politikanin_iskontolu_degeri": 210.1671332480876,
+    "ortam_ort": 1865.5999999999992,
+    "ortam_yg95": 5.397229809750942,
+    "fark_ortam": 0.0,
+    "fark_ortam_yg95": 0.0,
+    "kesin_beklenen": 1869.0073462101986,
+    "fark_kesin": 0.0,
+    "fark_kesin_yuzde": 0.0,
+    "ortam_model_en_buyuk_fark": 4.547473508864641e-13,
+    "ikame_karari_farkli_durum": 19,
+    "ikame_karari_durum": [
+     298,
+     285
+    ],
+    "beklenen_istek_sayisi": [
+     15.923314184598677,
+     15.923314184598677
+    ]
+   },
+   "0.8": {
+    "iskontolu_amac_degeri": 109.5353,
+    "iskontosuz_politikanin_iskontolu_degeri": 109.53527051376804,
+    "ortam_ort": 1865.5999999999992,
+    "ortam_yg95": 5.397229809750942,
+    "fark_ortam": 0.0,
+    "fark_ortam_yg95": 0.0,
+    "kesin_beklenen": 1869.0073462101986,
+    "fark_kesin": 0.0,
+    "fark_kesin_yuzde": 0.0,
+    "ortam_model_en_buyuk_fark": 4.547473508864641e-13,
+    "ikame_karari_farkli_durum": 37,
+    "ikame_karari_durum": [
+     298,
+     267
+    ],
+    "beklenen_istek_sayisi": [
+     15.923314184598677,
+     15.923314184598677
+    ]
+   }
+  }
+ },
+ "lam2": {
+  "senaryo": "lam2",
+  "lam": 2.0,
+  "uyum_suresi": 0,
+  "n": 300,
+  "iskontosuz": {
+   "ortam_ort": 1706.9993333333332,
+   "ortam_yg95": 2.4385068005936876,
+   "kesin_beklenen": 1707.6725,
+   "ortam_model_en_buyuk_fark": 4.547473508864641e-13
+  },
+  "bekleme": {
+   "ortam_ort": 1830.6233333333332,
+   "kesin_beklenen": 1830.204850558215
+  },
+  "gunluk_esitlik": {
+   "cekilis": 5,
+   "en_buyuk_gunluk_fark": 7.105427357601002e-15
+  },
+  "iskontolu": {
+   "0.99": {
+    "iskontolu_amac_degeri": 1124.3,
+    "iskontosuz_politikanin_iskontolu_degeri": 1124.299974274411,
+    "ortam_ort": 1706.9993333333332,
+    "ortam_yg95": 2.4385068005936876,
+    "fark_ortam": 0.0,
+    "fark_ortam_yg95": 0.0,
+    "kesin_beklenen": 1707.6724984887846,
+    "fark_kesin": 0.0,
+    "fark_kesin_yuzde": 0.0,
+    "ortam_model_en_buyuk_fark": 4.547473508864641e-13,
+    "ikame_karari_farkli_durum": 2,
+    "ikame_karari_durum": [
+     117,
+     115
+    ],
+    "beklenen_istek_sayisi": [
+     12.68512381423837,
+     12.68512381423837
+    ]
+   },
+   "0.999": {
+    "iskontolu_amac_degeri": 1631.0222,
+    "iskontosuz_politikanin_iskontolu_degeri": 1631.022175744059,
+    "ortam_ort": 1706.9993333333332,
+    "ortam_yg95": 2.4385068005936876,
+    "fark_ortam": 0.0,
+    "fark_ortam_yg95": 0.0,
+    "kesin_beklenen": 1707.6724984887846,
+    "fark_kesin": 0.0,
+    "fark_kesin_yuzde": 0.0,
+    "ortam_model_en_buyuk_fark": 4.547473508864641e-13,
+    "ikame_karari_farkli_durum": 1,
+    "ikame_karari_durum": [
+     117,
+     116
+    ],
+    "beklenen_istek_sayisi": [
+     12.68512381423837,
+     12.68512381423837
+    ]
+   },
+   "0.95": {
+    "iskontolu_amac_degeri": 399.9614,
+    "iskontosuz_politikanin_iskontolu_degeri": 399.96144446920516,
+    "ortam_ort": 1706.9993333333332,
+    "ortam_yg95": 2.4385068005936876,
+    "fark_ortam": 0.0,
+    "fark_ortam_yg95": 0.0,
+    "kesin_beklenen": 1707.6724984887846,
+    "fark_kesin": 0.0,
+    "fark_kesin_yuzde": 0.0,
+    "ortam_model_en_buyuk_fark": 4.547473508864641e-13,
+    "ikame_karari_farkli_durum": 20,
+    "ikame_karari_durum": [
+     117,
+     97
+    ],
+    "beklenen_istek_sayisi": [
+     12.68512381423837,
+     12.68512381423837
+    ]
+   },
+   "0.9": {
+    "iskontolu_amac_degeri": 210.1387,
+    "iskontosuz_politikanin_iskontolu_degeri": 210.13868124301518,
+    "ortam_ort": 1707.5313333333331,
+    "ortam_yg95": 2.4356707273731066,
+    "fark_ortam": 0.5320000000000239,
+    "fark_ortam_yg95": 0.46964430864067047,
+    "kesin_beklenen": 1708.2858060234562,
+    "fark_kesin": 0.6133075346715486,
+    "fark_kesin_yuzde": 0.03591482179482886,
+    "ortam_model_en_buyuk_fark": 4.547473508864641e-13,
+    "ikame_karari_farkli_durum": 26,
+    "ikame_karari_durum": [
+     117,
+     91
+    ],
+    "beklenen_istek_sayisi": [
+     12.68512381423837,
+     12.050229886008083
+    ]
+   },
+   "0.8": {
+    "iskontolu_amac_degeri": 109.5353,
+    "iskontosuz_politikanin_iskontolu_degeri": 109.53526442420471,
+    "ortam_ort": 1719.083333333333,
+    "ortam_yg95": 2.0722284901183707,
+    "fark_ortam": 12.08400000000011,
+    "fark_ortam_yg95": 1.719986685298599,
+    "kesin_beklenen": 1719.9647208174824,
+    "fark_kesin": 12.29222232869779,
+    "fark_kesin_yuzde": 0.7198231709871693,
+    "ortam_model_en_buyuk_fark": 4.547473508864641e-13,
+    "ikame_karari_farkli_durum": 59,
+    "ikame_karari_durum": [
+     117,
+     58
+    ],
+    "beklenen_istek_sayisi": [
+     12.68512381423837,
+     9.693073522778565
+    ]
+   }
+  }
+ },
+ "lam4": {
+  "senaryo": "lam4",
+  "lam": 4.0,
+  "uyum_suresi": 0,
+  "n": 300,
+  "iskontosuz": {
+   "ortam_ort": 1785.9806666666661,
+   "ortam_yg95": 3.082317958180869,
+   "kesin_beklenen": 1787.9615,
+   "ortam_model_en_buyuk_fark": 6.821210263296962e-13
+  },
+  "bekleme": {
+   "ortam_ort": 2116.2833333333333,
+   "kesin_beklenen": 2115.673562489592
+  },
+  "gunluk_esitlik": {
+   "cekilis": 5,
+   "en_buyuk_gunluk_fark": 7.105427357601002e-15
+  },
+  "iskontolu": {
+   "0.99": {
+    "iskontolu_amac_degeri": 1156.3512,
+    "iskontosuz_politikanin_iskontolu_degeri": 1156.3511999273499,
+    "ortam_ort": 1785.9806666666661,
+    "ortam_yg95": 3.082317958180869,
+    "fark_ortam": 0.0,
+    "fark_ortam_yg95": 0.0,
+    "kesin_beklenen": 1787.961498099744,
+    "fark_kesin": 0.0,
+    "fark_kesin_yuzde": 0.0,
+    "ortam_model_en_buyuk_fark": 6.821210263296962e-13,
+    "ikame_karari_farkli_durum": 0,
+    "ikame_karari_durum": [
+     175,
+     175
+    ],
+    "beklenen_istek_sayisi": [
+     15.256258768230543,
+     15.256258768230543
+    ]
+   },
+   "0.999": {
+    "iskontolu_amac_degeri": 1704.2158,
+    "iskontosuz_politikanin_iskontolu_degeri": 1704.215782184958,
+    "ortam_ort": 1785.9806666666661,
+    "ortam_yg95": 3.082317958180869,
+    "fark_ortam": 0.0,
+    "fark_ortam_yg95": 0.0,
+    "kesin_beklenen": 1787.961498099744,
+    "fark_kesin": 0.0,
+    "fark_kesin_yuzde": 0.0,
+    "ortam_model_en_buyuk_fark": 6.821210263296962e-13,
+    "ikame_karari_farkli_durum": 0,
+    "ikame_karari_durum": [
+     175,
+     175
+    ],
+    "beklenen_istek_sayisi": [
+     15.256258768230543,
+     15.256258768230543
+    ]
+   },
+   "0.95": {
+    "iskontolu_amac_degeri": 400.9022,
+    "iskontosuz_politikanin_iskontolu_degeri": 400.902345741968,
+    "ortam_ort": 1786.4579999999994,
+    "ortam_yg95": 3.0800054866557005,
+    "fark_ortam": 0.477333333333357,
+    "fark_ortam_yg95": 0.6485468775062837,
+    "kesin_beklenen": 1788.011436458467,
+    "fark_kesin": 0.049938358723011333,
+    "fark_kesin_yuzde": 0.0027930332267269804,
+    "ortam_model_en_buyuk_fark": 6.821210263296962e-13,
+    "ikame_karari_farkli_durum": 13,
+    "ikame_karari_durum": [
+     175,
+     162
+    ],
+    "beklenen_istek_sayisi": [
+     15.256258768230543,
+     15.12554050264464
+    ]
+   },
+   "0.9": {
+    "iskontolu_amac_degeri": 210.1525,
+    "iskontosuz_politikanin_iskontolu_degeri": 210.15269923217622,
+    "ortam_ort": 1793.4433333333325,
+    "ortam_yg95": 3.1517423433861587,
+    "fark_ortam": 7.462666666666716,
+    "fark_ortam_yg95": 2.8167266576058876,
+    "kesin_beklenen": 1794.6120227102167,
+    "fark_kesin": 6.650524610472758,
+    "fark_kesin_yuzde": 0.3719612876195027,
+    "ortam_model_en_buyuk_fark": 6.821210263296962e-13,
+    "ikame_karari_farkli_durum": 56,
+    "ikame_karari_durum": [
+     175,
+     145
+    ],
+    "beklenen_istek_sayisi": [
+     15.256258768230543,
+     13.581914318505788
+    ]
+   },
+   "0.8": {
+    "iskontolu_amac_degeri": 109.5353,
+    "iskontosuz_politikanin_iskontolu_degeri": 109.53526729813245,
+    "ortam_ort": 1795.3973333333329,
+    "ortam_yg95": 3.119112060475487,
+    "fark_ortam": 9.416666666666698,
+    "fark_ortam_yg95": 2.8745505332779673,
+    "kesin_beklenen": 1796.8621227898038,
+    "fark_kesin": 8.900624690059885,
+    "fark_kesin_yuzde": 0.49780852101790346,
+    "ortam_model_en_buyuk_fark": 4.547473508864641e-13,
+    "ikame_karari_farkli_durum": 59,
+    "ikame_karari_durum": [
+     175,
+     142
+    ],
+    "beklenen_istek_sayisi": [
+     15.256258768230543,
+     13.505934267720521
+    ]
+   }
+  }
+ },
+ "tta28": {
+  "senaryo": "tta28",
+  "lam": 8.0,
+  "uyum_suresi": 28,
+  "n": 300,
+  "iskontosuz": {
+   "ortam_ort": 2149.6626666666666,
+   "ortam_yg95": 7.0192048090049575,
+   "kesin_beklenen": 2149.7717,
+   "ortam_model_en_buyuk_fark": 9.094947017729282e-13
+  },
+  "bekleme": {
+   "ortam_ort": 2687.6033333333335,
+   "kesin_beklenen": 2686.6109863523325
+  },
+  "gunluk_esitlik": {
+   "cekilis": 5,
+   "en_buyuk_gunluk_fark": 7.105427357601002e-15
+  },
+  "iskontolu": {
+   "0.99": {
+    "iskontolu_amac_degeri": 1312.6618,
+    "iskontosuz_politikanin_iskontolu_degeri": 1312.6618410227718,
+    "ortam_ort": 2149.6626666666666,
+    "ortam_yg95": 7.0192048090049575,
+    "fark_ortam": 0.0,
+    "fark_ortam_yg95": 0.0,
+    "kesin_beklenen": 2149.7717477797996,
+    "fark_kesin": 0.0,
+    "fark_kesin_yuzde": 0.0,
+    "ortam_model_en_buyuk_fark": 9.094947017729282e-13,
+    "ikame_karari_farkli_durum": 1,
+    "ikame_karari_durum": [
+     128,
+     127
+    ],
+    "beklenen_istek_sayisi": [
+     10.99936266127413,
+     10.99936266127413
+    ]
+   },
+   "0.999": {
+    "iskontolu_amac_degeri": 2036.8783,
+    "iskontosuz_politikanin_iskontolu_degeri": 2036.878294564327,
+    "ortam_ort": 2149.6626666666666,
+    "ortam_yg95": 7.0192048090049575,
+    "fark_ortam": 0.0,
+    "fark_ortam_yg95": 0.0,
+    "kesin_beklenen": 2149.7717477797996,
+    "fark_kesin": 0.0,
+    "fark_kesin_yuzde": 0.0,
+    "ortam_model_en_buyuk_fark": 9.094947017729282e-13,
+    "ikame_karari_farkli_durum": 1,
+    "ikame_karari_durum": [
+     128,
+     127
+    ],
+    "beklenen_istek_sayisi": [
+     10.99936266127413,
+     10.99936266127413
+    ]
+   },
+   "0.95": {
+    "iskontolu_amac_degeri": 406.3243,
+    "iskontosuz_politikanin_iskontolu_degeri": 406.32430845087333,
+    "ortam_ort": 2149.6626666666666,
+    "ortam_yg95": 7.0192048090049575,
+    "fark_ortam": 0.0,
+    "fark_ortam_yg95": 0.0,
+    "kesin_beklenen": 2149.7717477797996,
+    "fark_kesin": 0.0,
+    "fark_kesin_yuzde": 0.0,
+    "ortam_model_en_buyuk_fark": 9.094947017729282e-13,
+    "ikame_karari_farkli_durum": 2,
+    "ikame_karari_durum": [
+     128,
+     126
+    ],
+    "beklenen_istek_sayisi": [
+     10.99936266127413,
+     10.99936266127413
+    ]
+   },
+   "0.9": {
+    "iskontolu_amac_degeri": 210.2287,
+    "iskontosuz_politikanin_iskontolu_degeri": 210.22873781854676,
+    "ortam_ort": 2149.6626666666666,
+    "ortam_yg95": 7.0192048090049575,
+    "fark_ortam": 0.0,
+    "fark_ortam_yg95": 0.0,
+    "kesin_beklenen": 2149.7717477797996,
+    "fark_kesin": 0.0,
+    "fark_kesin_yuzde": 0.0,
+    "ortam_model_en_buyuk_fark": 9.094947017729282e-13,
+    "ikame_karari_farkli_durum": 5,
+    "ikame_karari_durum": [
+     128,
+     123
+    ],
+    "beklenen_istek_sayisi": [
+     10.99936266127413,
+     10.99936266127413
+    ]
+   },
+   "0.8": {
+    "iskontolu_amac_degeri": 109.5353,
+    "iskontosuz_politikanin_iskontolu_degeri": 109.53527750816276,
+    "ortam_ort": 2149.6626666666666,
+    "ortam_yg95": 7.0192048090049575,
+    "fark_ortam": 0.0,
+    "fark_ortam_yg95": 0.0,
+    "kesin_beklenen": 2149.7717477797996,
+    "fark_kesin": 0.0,
+    "fark_kesin_yuzde": 0.0,
+    "ortam_model_en_buyuk_fark": 9.094947017729282e-13,
+    "ikame_karari_farkli_durum": 12,
+    "ikame_karari_durum": [
+     128,
+     116
+    ],
+    "beklenen_istek_sayisi": [
+     10.99936266127413,
+     10.99936266127413
+    ]
+   }
+  }
+ }
+}

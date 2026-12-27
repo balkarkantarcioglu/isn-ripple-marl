@@ -1,0 +1,223 @@
+{
+ "scen": "hard3",
+ "butce": 3,
+ "n_deg": 300,
+ "dp_rl_ortak": {
+  "maliyet_ort": 1862.714,
+  "karar_gunu_bolum_basina": 60.0,
+  "uygun_firma_karar_bolum_basina": 103.13,
+  "uygunken_ikame_orani": 0.449432754775526,
+  "ayni_yerel_durum_cift_sayisi_bolum_basina": 7.486666666666666,
+  "ayni_yerel_durumda_farkli_eylem_orani": 0.41985752448797864,
+  "farkli_eylemde_ikame_isteyen_firma_sirasi": [
+   115,
+   218,
+   610
+  ],
+  "en_az_iki_uygun_firma_gun_bolum_basina": 37.056666666666665,
+  "o_gunlerde_karisik_eylem_orani": 0.4658630925609427,
+  "karar_otekilere_bagli_pay": 0.7997026406800478,
+  "karar_otekilerin_stokuna_bagli_pay": 0.26713856297876465,
+  "karar_otekilerin_yoldaki_birimine_bagli_pay": 0.6410032644881865,
+  "ikame_kararlarinda_otekilere_bagli_pay": 0.6800431499460625,
+  "bagimlilik_olculen_karar": 30939,
+  "teslim_bolum_basina": 55.836666666666666,
+  "teslim_firma_bolum_basina": [
+   19.106666666666666,
+   18.993333333333332,
+   17.736666666666668
+  ],
+  "teslim_firma_payi": [
+   0.34218852605814576,
+   0.3401587964897618,
+   0.3176526774520924
+  ],
+  "istek_firma_bolum_basina": [
+   33.00666666666667,
+   34.54333333333334,
+   35.61
+  ],
+  "istek_sayisi_firma_bolum_basina": [
+   14.656666666666666,
+   15.593333333333334,
+   16.1
+  ],
+  "karsilanma_orani_firma": [
+   0.5788729549585943,
+   0.549840779696999,
+   0.49808106337171204
+  ],
+  "istek_basina_teslim": 1.2046745774901115,
+  "istek_basina_istenen": 2.2256742179072275,
+  "varis_turu_payi": {
+   "tam": 0.33038475368572456,
+   "kismi": 0.38612010068320746,
+   "sifir": 0.283495145631068
+  },
+  "teslim_periyot_gunu_payi": [
+   0.6946450958151752,
+   0.16834815831890634,
+   0.13700674586591846
+  ],
+  "istek_varis_periyot_gunu_payi": [
+   0.5063008918185343,
+   0.26279565723148507,
+   0.2309034509499806
+  ],
+  "istek_acilis_gunu_faz_payi": [
+   0.5157137720244517,
+   0.25911542610571736,
+   0.225170801869831
+  ],
+  "istek_miktari_dagilimi": {
+   "2": 0.8829198130169004,
+   "3": 0.008486156058971593,
+   "4": 0.10859403092412802
+  },
+  "istek_ani_stok_dagilimi": {
+   "0": 0.08428622797554837,
+   "1": 0.203955411722402,
+   "2": 0.3176555195972672,
+   "3": 0.22430780294857966,
+   "4": 0.08867313915857605,
+   "5": 0.008486156058971593,
+   "6": 0.07263574253865517
+  },
+  "periyot_kullanim_dagilimi": {
+   "0": 0.06066666666666667,
+   "2": 0.026166666666666668,
+   "3": 0.9131666666666667
+  },
+  "periyot_kullanim_ort": 2.7918333333333334,
+  "butce_tam_kullanilan_periyot_payi": 0.9131666666666667,
+  "ilk_istek_gunu_firma_ort": [
+   61.25,
+   61.373333333333335,
+   61.486666666666665
+  ],
+  "gozlem": {
+   "n": 13905,
+   "gozlenen_ile_varis_gunu_butcesi_farkli": 0.746997482919813,
+   "istek_ve_varis_ayni_periyotta": 0.0,
+   "sayi_esit_ama_baska_periyot": 0.253002517080187,
+   "gozlem_yeter_dedi_eksik_geldi": 0.2880978065444085,
+   "gozlem_yetmez_dedi_tam_geldi": 0.23236245954692555
+  },
+  "erisilebilir_ortak_durumlarda_otekilere_bagli_pay": 0.8109197430769047,
+  "saglama": {
+   "ortam_maliyet_ort": 1862.714,
+   "model_maliyet_ort": 1862.714,
+   "bolum_bazinda_en_buyuk_fark": 0.0,
+   "durum_uyumsuzlugu": 0,
+   "beklenen": 1864.6428,
+   "cozum_s": 100.86640391799995
+  }
+ },
+ "acgozlu": {
+  "maliyet_ort": 2109.2566666666667,
+  "karar_gunu_bolum_basina": 60.0,
+  "uygun_firma_karar_bolum_basina": 42.85666666666667,
+  "uygunken_ikame_orani": 1.0,
+  "ayni_yerel_durum_cift_sayisi_bolum_basina": 1.5566666666666666,
+  "ayni_yerel_durumda_farkli_eylem_orani": 0.0,
+  "farkli_eylemde_ikame_isteyen_firma_sirasi": [
+   0,
+   0,
+   0
+  ],
+  "en_az_iki_uygun_firma_gun_bolum_basina": 11.463333333333333,
+  "o_gunlerde_karisik_eylem_orani": 0.0,
+  "karar_otekilere_bagli_pay": null,
+  "karar_otekilerin_stokuna_bagli_pay": null,
+  "karar_otekilerin_yoldaki_birimine_bagli_pay": null,
+  "ikame_kararlarinda_otekilere_bagli_pay": null,
+  "bagimlilik_olculen_karar": 0,
+  "teslim_bolum_basina": 52.1,
+  "teslim_firma_bolum_basina": [
+   20.39666666666667,
+   18.026666666666667,
+   13.676666666666666
+  ],
+  "teslim_firma_payi": [
+   0.39149072296865,
+   0.346001279590531,
+   0.26250799744081893
+  ],
+  "istek_firma_bolum_basina": [
+   38.056666666666665,
+   41.14333333333333,
+   42.85666666666667
+  ],
+  "istek_sayisi_firma_bolum_basina": [
+   13.863333333333333,
+   14.586666666666666,
+   14.406666666666666
+  ],
+  "karsilanma_orani_firma": [
+   0.5359551545940264,
+   0.4381430770477194,
+   0.3191257680640896
+  ],
+  "istek_basina_teslim": 1.215680174224158,
+  "istek_basina_istenen": 2.848020533561484,
+  "varis_turu_payi": {
+   "tam": 0.2985922065800731,
+   "kismi": 0.3140701563350704,
+   "sifir": 0.3873376370848565
+  },
+  "teslim_periyot_gunu_payi": [
+   0.46564299424184263,
+   0.3767114523352527,
+   0.15764555342290468
+  ],
+  "istek_varis_periyot_gunu_payi": [
+   0.3060873364830543,
+   0.4225359805554797,
+   0.271376682961466
+  ],
+  "istek_acilis_gunu_faz_payi": [
+   0.2984366492961033,
+   0.437582639807109,
+   0.26398071089678776
+  ],
+  "istek_miktari_dagilimi": {
+   "2": 0.5299836664851831,
+   "3": 0.09201213346814964,
+   "4": 0.3780042000466672
+  },
+  "istek_ani_stok_dagilimi": {
+   "0": 0.13253480594228825,
+   "1": 0.11876798631095901,
+   "2": 0.12763475149723885,
+   "3": 0.1777241969355215,
+   "4": 0.20976899743330482,
+   "5": 0.09201213346814964,
+   "6": 0.14155712841253792
+  },
+  "periyot_kullanim_dagilimi": {
+   "0": 0.0915,
+   "2": 0.1205,
+   "3": 0.788
+  },
+  "periyot_kullanim_ort": 2.605,
+  "butce_tam_kullanilan_periyot_payi": 0.788,
+  "ilk_istek_gunu_firma_ort": [
+   59.8,
+   59.8,
+   59.75333333333333
+  ],
+  "gozlem": {
+   "n": 12857,
+   "gozlenen_ile_varis_gunu_butcesi_farkli": 0.6135179279769776,
+   "istek_ve_varis_ayni_periyotta": 0.0,
+   "sayi_esit_ama_baska_periyot": 0.3864820720230225,
+   "gozlem_yeter_dedi_eksik_geldi": 0.18526872520805787,
+   "gozlem_yetmez_dedi_tam_geldi": 0.1571128568095201
+  },
+  "saglama": {
+   "ortam_maliyet_ort": 2109.2566666666667,
+   "model_maliyet_ort": 2109.2566666666667,
+   "durum_uyumsuzlugu": 0
+  }
+ }
+}

@@ -1,0 +1,546 @@
+{
+ "uretici": "scripts/g11_bilgi_yapisi.py",
+ "taban": "IPPO_local",
+ "senaryolar": {
+  "emp": {
+   "IPPO_shared": {
+    "fark": 25.3327,
+    "alt": -0.2975,
+    "ust": 69.09
+   },
+   "IPPO_ctrl": {
+    "fark": 8.8062,
+    "alt": 0.6111,
+    "ust": 18.7731
+   },
+   "MAPPO_ctde": {
+    "fark": 11.4232,
+    "alt": -1.7709,
+    "ust": 33.632
+   },
+   "B4_central": {
+    "fark": 126.0278,
+    "alt": 111.3112,
+    "ust": 141.1964
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": 2.617,
+    "alt": -15.2952,
+    "ust": 27.7723
+   }
+  },
+  "hard1": {
+   "IPPO_shared": {
+    "fark": -11.6755,
+    "alt": -47.1291,
+    "ust": 24.5418
+   },
+   "IPPO_ctrl": {
+    "fark": -13.5794,
+    "alt": -49.2548,
+    "ust": 24.9419
+   },
+   "MAPPO_ctde": {
+    "fark": 9.6556,
+    "alt": -33.7276,
+    "ust": 55.7184
+   },
+   "B4_central": {
+    "fark": -63.8711,
+    "alt": -92.8416,
+    "ust": -36.8946
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": 23.235,
+    "alt": -21.8525,
+    "ust": 69.8667
+   }
+  },
+  "hard2": {
+   "IPPO_shared": {
+    "fark": -10.9002,
+    "alt": -52.1226,
+    "ust": 19.0692
+   },
+   "IPPO_ctrl": {
+    "fark": 11.9757,
+    "alt": -36.9837,
+    "ust": 53.1338
+   },
+   "MAPPO_ctde": {
+    "fark": 11.2572,
+    "alt": -30.8007,
+    "ust": 41.3548
+   },
+   "B4_central": {
+    "fark": -87.847,
+    "alt": -128.7155,
+    "ust": -58.8758
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": -0.7184,
+    "alt": -34.0478,
+    "ust": 27.1574
+   }
+  },
+  "hard3": {
+   "IPPO_shared": {
+    "fark": -11.8796,
+    "alt": -40.8645,
+    "ust": 11.531
+   },
+   "IPPO_ctrl": {
+    "fark": -9.6456,
+    "alt": -38.4945,
+    "ust": 16.5897
+   },
+   "MAPPO_ctde": {
+    "fark": 3.842,
+    "alt": -29.4955,
+    "ust": 35.6159
+   },
+   "B4_central": {
+    "fark": -65.2518,
+    "alt": -95.5534,
+    "ust": -41.6753
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": 13.4875,
+    "alt": -7.3605,
+    "ust": 38.5335
+   }
+  },
+  "poisson": {
+   "IPPO_shared": {
+    "fark": -16.2301,
+    "alt": -41.0076,
+    "ust": 4.2641
+   },
+   "IPPO_ctrl": {
+    "fark": 15.183,
+    "alt": -20.0597,
+    "ust": 55.4
+   },
+   "MAPPO_ctde": {
+    "fark": 46.3894,
+    "alt": -8.3208,
+    "ust": 110.1806
+   },
+   "B4_central": {
+    "fark": 297.9753,
+    "alt": 247.2525,
+    "ust": 351.4768
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": 31.2064,
+    "alt": -28.8074,
+    "ust": 95.0366
+   }
+  },
+  "full": {
+   "IPPO_shared": {
+    "fark": -43.6595,
+    "alt": -91.5784,
+    "ust": -1.6267
+   },
+   "IPPO_ctrl": {
+    "fark": 2.6591,
+    "alt": -56.8144,
+    "ust": 62.1101
+   },
+   "MAPPO_ctde": {
+    "fark": -15.109,
+    "alt": -76.8037,
+    "ust": 43.7443
+   },
+   "B4_central": {
+    "fark": 302.1259,
+    "alt": 238.267,
+    "ust": 356.7686
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": -17.7681,
+    "alt": -77.8735,
+    "ust": 44.32
+   }
+  },
+  "partial": {
+   "IPPO_shared": {
+    "fark": 2.2242,
+    "alt": -3.6384,
+    "ust": 9.014
+   },
+   "IPPO_ctrl": {
+    "fark": 5.2403,
+    "alt": -2.8276,
+    "ust": 15.0569
+   },
+   "MAPPO_ctde": {
+    "fark": 11.753,
+    "alt": -1.2236,
+    "ust": 28.4462
+   },
+   "B4_central": {
+    "fark": 127.7771,
+    "alt": 116.322,
+    "ust": 139.6258
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": 6.5128,
+    "alt": -9.4852,
+    "ust": 24.9347
+   }
+  },
+  "lam0": {
+   "IPPO_shared": {
+    "fark": 0.0125,
+    "alt": 0.0,
+    "ust": 0.0376
+   },
+   "IPPO_ctrl": {
+    "fark": 1.6457,
+    "alt": 0.0,
+    "ust": 4.9372
+   },
+   "MAPPO_ctde": {
+    "fark": 0.5064,
+    "alt": 0.0,
+    "ust": 1.5193
+   },
+   "B4_central": {
+    "fark": 53.1808,
+    "alt": 23.7496,
+    "ust": 86.6087
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": -1.1393,
+    "alt": -4.9372,
+    "ust": 1.5193
+   }
+  },
+  "lam2": {
+   "IPPO_shared": {
+    "fark": 1.2253,
+    "alt": -5.9374,
+    "ust": 11.4656
+   },
+   "IPPO_ctrl": {
+    "fark": 2.4553,
+    "alt": -4.002,
+    "ust": 10.11
+   },
+   "MAPPO_ctde": {
+    "fark": 4.9015,
+    "alt": -4.8648,
+    "ust": 17.1588
+   },
+   "B4_central": {
+    "fark": 100.2525,
+    "alt": 74.9006,
+    "ust": 128.3759
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": 2.4462,
+    "alt": -8.1982,
+    "ust": 15.38
+   }
+  },
+  "lam4": {
+   "IPPO_shared": {
+    "fark": -14.6014,
+    "alt": -42.0846,
+    "ust": 2.9641
+   },
+   "IPPO_ctrl": {
+    "fark": -6.8159,
+    "alt": -36.1971,
+    "ust": 17.0682
+   },
+   "MAPPO_ctde": {
+    "fark": -16.1992,
+    "alt": -42.5868,
+    "ust": 0.5928
+   },
+   "B4_central": {
+    "fark": 83.9788,
+    "alt": 51.6162,
+    "ust": 110.1816
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": -9.3833,
+    "alt": -25.9002,
+    "ust": 2.623
+   }
+  },
+  "lam6": {
+   "IPPO_shared": {
+    "fark": -25.8424,
+    "alt": -70.276,
+    "ust": 7.9832
+   },
+   "IPPO_ctrl": {
+    "fark": -10.6963,
+    "alt": -57.0701,
+    "ust": 33.1311
+   },
+   "MAPPO_ctde": {
+    "fark": -32.056,
+    "alt": -73.7974,
+    "ust": -0.9083
+   },
+   "B4_central": {
+    "fark": 96.5025,
+    "alt": 47.7035,
+    "ust": 132.3655
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": -21.3597,
+    "alt": -51.7793,
+    "ust": -0.7665
+   }
+  },
+  "lam12": {
+   "IPPO_shared": {
+    "fark": 0.529,
+    "alt": -12.169,
+    "ust": 11.6343
+   },
+   "IPPO_ctrl": {
+    "fark": -2.7575,
+    "alt": -16.508,
+    "ust": 9.2608
+   },
+   "MAPPO_ctde": {
+    "fark": 3.1146,
+    "alt": -10.5805,
+    "ust": 17.4834
+   },
+   "B4_central": {
+    "fark": 152.365,
+    "alt": 132.6192,
+    "ust": 175.138
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": 5.872,
+    "alt": -7.2415,
+    "ust": 19.2713
+   }
+  },
+  "p2": {
+   "IPPO_shared": {
+    "fark": -12.7052,
+    "alt": -47.1704,
+    "ust": 9.3675
+   },
+   "IPPO_ctrl": {
+    "fark": -3.6834,
+    "alt": -42.8828,
+    "ust": 24.511
+   },
+   "MAPPO_ctde": {
+    "fark": -1.6748,
+    "alt": -38.9701,
+    "ust": 24.6023
+   },
+   "B4_central": {
+    "fark": 116.9128,
+    "alt": 80.2932,
+    "ust": 144.2833
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": 2.0086,
+    "alt": -17.0656,
+    "ust": 20.9559
+   }
+  },
+  "p10": {
+   "IPPO_shared": {
+    "fark": -6.7905,
+    "alt": -19.6462,
+    "ust": 3.0979
+   },
+   "IPPO_ctrl": {
+    "fark": 2.39,
+    "alt": -13.372,
+    "ust": 16.2894
+   },
+   "MAPPO_ctde": {
+    "fark": -6.9845,
+    "alt": -20.5294,
+    "ust": 3.7343
+   },
+   "B4_central": {
+    "fark": 130.5864,
+    "alt": 108.6691,
+    "ust": 153.6737
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": -9.3745,
+    "alt": -22.1443,
+    "ust": 1.2336
+   }
+  },
+  "p20": {
+   "IPPO_shared": {
+    "fark": 16.8414,
+    "alt": -21.0383,
+    "ust": 62.4123
+   },
+   "IPPO_ctrl": {
+    "fark": 8.8976,
+    "alt": -18.8876,
+    "ust": 32.077
+   },
+   "MAPPO_ctde": {
+    "fark": 3.8692,
+    "alt": -24.6476,
+    "ust": 28.25
+   },
+   "B4_central": {
+    "fark": 152.3962,
+    "alt": 122.9497,
+    "ust": 176.4141
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": -5.0284,
+    "alt": -26.8555,
+    "ust": 18.1062
+   }
+  },
+  "det": {
+   "IPPO_shared": {
+    "fark": 40.0,
+    "alt": -46.0005,
+    "ust": 127.099
+   },
+   "IPPO_ctrl": {
+    "fark": -52.08,
+    "alt": -132.622,
+    "ust": 36.424
+   },
+   "MAPPO_ctde": {
+    "fark": -52.76,
+    "alt": -131.8815,
+    "ust": 31.2475
+   },
+   "B4_central": {
+    "fark": 4.74,
+    "alt": -64.3578,
+    "ust": 69.6453
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": -0.68,
+    "alt": -84.9805,
+    "ust": 73.2615
+   }
+  },
+  "tta14": {
+   "IPPO_shared": {
+    "fark": -87.6309,
+    "alt": -160.8974,
+    "ust": -12.2243
+   },
+   "IPPO_ctrl": {
+    "fark": -22.6679,
+    "alt": -95.4737,
+    "ust": 49.4746
+   },
+   "MAPPO_ctde": {
+    "fark": -116.838,
+    "alt": -182.9115,
+    "ust": -51.0568
+   },
+   "B4_central": {
+    "fark": -18.671,
+    "alt": -80.822,
+    "ust": 41.9013
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": -94.1701,
+    "alt": -153.2723,
+    "ust": -32.4848
+   }
+  },
+  "tta28": {
+   "IPPO_shared": {
+    "fark": -16.066,
+    "alt": -102.8892,
+    "ust": 70.9863
+   },
+   "IPPO_ctrl": {
+    "fark": 16.5807,
+    "alt": -70.3812,
+    "ust": 104.9571
+   },
+   "MAPPO_ctde": {
+    "fark": -104.1629,
+    "alt": -195.927,
+    "ust": -12.1468
+   },
+   "B4_central": {
+    "fark": -45.6174,
+    "alt": -119.4602,
+    "ust": 31.1993
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": -120.7436,
+    "alt": -211.0588,
+    "ust": -24.9844
+   }
+  },
+  "det_tta14": {
+   "IPPO_shared": {
+    "fark": -6.16,
+    "alt": -109.352,
+    "ust": 97.087
+   },
+   "IPPO_ctrl": {
+    "fark": -29.96,
+    "alt": -130.509,
+    "ust": 62.964
+   },
+   "MAPPO_ctde": {
+    "fark": -16.88,
+    "alt": -113.4625,
+    "ust": 79.602
+   },
+   "B4_central": {
+    "fark": -11.9733,
+    "alt": -91.7073,
+    "ust": 59.4143
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": 13.08,
+    "alt": -81.7805,
+    "ust": 107.834
+   }
+  },
+  "det_tta28": {
+   "IPPO_shared": {
+    "fark": -30.36,
+    "alt": -91.749,
+    "ust": 26.941
+   },
+   "IPPO_ctrl": {
+    "fark": -18.42,
+    "alt": -83.884,
+    "ust": 44.431
+   },
+   "MAPPO_ctde": {
+    "fark": -159.66,
+    "alt": -225.0665,
+    "ust": -91.3625
+   },
+   "B4_central": {
+    "fark": -69.72,
+    "alt": -120.9695,
+    "ust": -14.875
+   },
+   "MAPPO_eksi_IPPO_ctrl": {
+    "fark": -141.24,
+    "alt": -213.915,
+    "ust": -72.6185
+   }
+  }
+ }
+}

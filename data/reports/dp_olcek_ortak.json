@@ -1,0 +1,60 @@
+{
+  "senaryo": "hard1 (3 günde 1 birim ikame kapasitesi, ampirik talep, g8)",
+  "satirlar": [
+    {
+      "n_firma": 1,
+      "butce": 1,
+      "firma_basina_durum_en_yogun_gun": 139,
+      "ortak_izgara_en_yogun_gun": 278,
+      "ortak_izgara_ufuk_toplami": 14578,
+      "tek_dizi_bellegi_GB": 0.0,
+      "durum": "çözüldü",
+      "beklenen_maliyet": 608.13,
+      "sure_s": 0.2,
+      "tepe_bellek_GB": 0.04
+    },
+    {
+      "n_firma": 2,
+      "butce": 1,
+      "firma_basina_durum_en_yogun_gun": 139,
+      "ortak_izgara_en_yogun_gun": 38642,
+      "ortak_izgara_ufuk_toplami": 1785098,
+      "tek_dizi_bellegi_GB": 0.0,
+      "durum": "çözüldü",
+      "beklenen_maliyet": 1340.22,
+      "sure_s": 0.5,
+      "tepe_bellek_GB": 0.06
+    },
+    {
+      "n_firma": 3,
+      "butce": 1,
+      "firma_basina_durum_en_yogun_gun": 139,
+      "ortak_izgara_en_yogun_gun": 5371238,
+      "ortak_izgara_ufuk_toplami": 228953386,
+      "tek_dizi_bellegi_GB": 0.04,
+      "durum": "çözüldü",
+      "beklenen_maliyet": 2209.67,
+      "sure_s": 223.0,
+      "tepe_bellek_GB": 1.09
+    },
+    {
+      "n_firma": 4,
+      "butce": 1,
+      "firma_basina_durum_en_yogun_gun": 139,
+      "ortak_izgara_en_yogun_gun": 746602082,
+      "ortak_izgara_ufuk_toplami": 29650028954,
+      "tek_dizi_bellegi_GB": 5.97,
+      "durum": "çözülmedi (yalnız ızgara boyutu)"
+    },
+    {
+      "n_firma": 5,
+      "butce": 1,
+      "firma_basina_durum_en_yogun_gun": 139,
+      "ortak_izgara_en_yogun_gun": 103777689398,
+      "ortak_izgara_ufuk_toplami": 3859423528138,
+      "tek_dizi_bellegi_GB": 830.22,
+      "durum": "çözülmedi (yalnız ızgara boyutu)"
+    }
+  ],
+  "not_n4": "7 GB bellekte denendi, bellek yetmediği için tamamlanamadı"
+}

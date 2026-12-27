@@ -1,0 +1,87 @@
+{
+ "deney": "g11t",
+ "makine": {
+  "platform": "Windows",
+  "python": "3.11.15",
+  "torch_threads": 1
+ },
+ "senaryo": "emp",
+ "serbest_dp_olay_sirasi": "ortam",
+ "satirlar": [
+  {
+   "yontem": "DP-RL (firma başına)",
+   "cozme_s": 0.028837199999543373,
+   "bolum_s": 0.007707199998549186,
+   "n_durum": 4738
+  },
+  {
+   "yontem": "Serbest DP (firma başına)",
+   "cozme_s": 1.0100660000025528,
+   "bolum_s": 0.000726499994925689,
+   "n_durum": 114897
+  },
+  {
+   "yontem": "Planlayıcı (MILP), gerçekleşme başına",
+   "cozme_s": 0.11365150000347057,
+   "cozme_s_min": 0.11004859999957262,
+   "cozme_s_max": 0.15372759999445407,
+   "n_gerceklesme": 10,
+   "not": "300 gerçekleşme için toplam ≈ 34 s"
+  },
+  {
+   "yontem": "Ortak DP-RL (hard1)",
+   "cozme_s": 31.0322187999991,
+   "n_durum": 44516040
+  },
+  {
+   "yontem": "Ortak serbest DP (hard1)",
+   "cozme_s": 2.8253457999962848,
+   "n_durum": 3260950
+  },
+  {
+   "yontem": "IPPO_local (eğitim, kampanya kaydı)",
+   "n_model": 30,
+   "egitim_s_medyan": 584.4,
+   "egitim_s_min": 559.9,
+   "egitim_s_max": 610.6,
+   "not": "On iki eğitim aynı anda çalışırken ölçüldü, tek başına daha kısa sürebilir",
+   "bolum_s": 0.0834663499990711
+  },
+  {
+   "yontem": "IPPO_shared (eğitim, kampanya kaydı)",
+   "n_model": 30,
+   "egitim_s_medyan": 592.3,
+   "egitim_s_min": 566.9,
+   "egitim_s_max": 618.9,
+   "not": "On iki eğitim aynı anda çalışırken ölçüldü, tek başına daha kısa sürebilir",
+   "bolum_s": 0.08516135000172653
+  },
+  {
+   "yontem": "MAPPO_ctde (eğitim, kampanya kaydı)",
+   "n_model": 30,
+   "egitim_s_medyan": 526.3,
+   "egitim_s_min": 514.3,
+   "egitim_s_max": 541.6,
+   "not": "On iki eğitim aynı anda çalışırken ölçüldü, tek başına daha kısa sürebilir",
+   "bolum_s": 0.018520199995691655
+  },
+  {
+   "yontem": "B4_central (eğitim, kampanya kaydı)",
+   "n_model": 30,
+   "egitim_s_medyan": 546.3,
+   "egitim_s_min": 526.6,
+   "egitim_s_max": 590.6,
+   "not": "On iki eğitim aynı anda çalışırken ölçüldü, tek başına daha kısa sürebilir",
+   "bolum_s": 0.050710700001218356
+  },
+  {
+   "yontem": "IPPO_ctrl (eğitim, kampanya kaydı)",
+   "n_model": 30,
+   "egitim_s_medyan": 558.45,
+   "egitim_s_min": 523.1,
+   "egitim_s_max": 594.4,
+   "not": "On iki eğitim aynı anda çalışırken ölçüldü, tek başına daha kısa sürebilir",
+   "bolum_s": 0.018604799999593524
+  }
+ ]
+}

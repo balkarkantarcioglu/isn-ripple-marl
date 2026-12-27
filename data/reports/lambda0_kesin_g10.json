@@ -1,0 +1,29 @@
+{
+ "kampanya": "g10",
+ "senaryolar": {
+  "det": {
+   "lambda_0": {
+    "dp_rl": 1626.0,
+    "bekleme": 1626.0,
+    "kosulsuz_ikame": 2364.0
+   },
+   "lambda_8": {
+    "dp_rl": 1821.6,
+    "bekleme": 2634.0,
+    "kosulsuz_ikame": 2364.0
+   }
+  },
+  "emp": {
+   "lambda_0": {
+    "dp_rl": 1544.7361,
+    "bekleme": 1544.7361,
+    "kosulsuz_ikame": 2228.1184
+   },
+   "lambda_8": {
+    "dp_rl": 1869.0073,
+    "bekleme": 2686.611,
+    "kosulsuz_ikame": 2228.5873
+   }
+  }
+ }
+}

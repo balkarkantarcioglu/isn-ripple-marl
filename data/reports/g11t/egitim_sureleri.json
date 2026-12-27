@@ -1,0 +1,78 @@
+{
+ "uretici": "scripts/g11_egitim_sureleri.py",
+ "kampanya": "g11t",
+ "senaryo": "emp",
+ "egitim": {
+  "B4_central": {
+   "ad": "Merkezi ajan",
+   "n_model": 30,
+   "medyan_s": 546.3,
+   "en_az_s": 526.6,
+   "en_cok_s": 590.6,
+   "ortam_gunu": [
+    200000
+   ],
+   "torch_is_parcacigi": [
+    1
+   ]
+  },
+  "IPPO_local": {
+   "ad": "IPPO-yerel",
+   "n_model": 30,
+   "medyan_s": 584.4,
+   "en_az_s": 559.9,
+   "en_cok_s": 610.6,
+   "ortam_gunu": [
+    600000
+   ],
+   "torch_is_parcacigi": [
+    1
+   ]
+  },
+  "IPPO_shared": {
+   "ad": "IPPO-paylaşımlı",
+   "n_model": 30,
+   "medyan_s": 592.3,
+   "en_az_s": 566.9,
+   "en_cok_s": 618.9,
+   "ortam_gunu": [
+    600000
+   ],
+   "torch_is_parcacigi": [
+    1
+   ]
+  },
+  "MAPPO_ctde": {
+   "ad": "MAPPO",
+   "n_model": 30,
+   "medyan_s": 526.3,
+   "en_az_s": 514.3,
+   "en_cok_s": 541.6,
+   "ortam_gunu": [
+    600000
+   ],
+   "torch_is_parcacigi": [
+    1
+   ]
+  },
+  "IPPO_ctrl": {
+   "ad": "IPPO-denetim",
+   "n_model": 30,
+   "medyan_s": 558.45,
+   "en_az_s": 523.1,
+   "en_cok_s": 594.4,
+   "ortam_gunu": [
+    600000
+   ],
+   "torch_is_parcacigi": [
+    1
+   ]
+  }
+ },
+ "durum_sayisi": {
+  "dp_rl": 4738,
+  "dp_serbest": 114897,
+  "dp_rl_ortak_hard1": 44516040,
+  "dp_serbest_ortak_hard1": 3260950
+ }
+}

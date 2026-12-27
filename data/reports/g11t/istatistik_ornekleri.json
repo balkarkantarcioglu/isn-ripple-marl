@@ -1,0 +1,526 @@
+{
+ "uretici": "scripts/g11_istatistik_ornekleri.py",
+ "ippo_paylasimli_emp": {
+  "bant_n": 28,
+  "bant_alt": 1866.48,
+  "bant_ust": 1901.21,
+  "disarida": [
+   2031.66,
+   2424.3
+  ],
+  "disarida_bant_ustune_uzaklik": [
+   130.5,
+   523.1
+  ],
+  "bant_aralik": [
+   1870.56,
+   1877.56
+  ]
+ },
+ "wilcoxon": {
+  "test_sayisi": 79,
+  "en_buyuk_p": 9.326222648536526e-25,
+  "en_buyuk_p_senaryo": "partial",
+  "en_buyuk_p_kural": "B5_esik_ikame",
+  "deterministik_test_yapilmayan": [
+   "det",
+   "det_tta14",
+   "det_tta28"
+  ],
+  "atlanan": [
+   "full",
+   "lam0:B0_noop",
+   "shift_k2_d40",
+   "shift_k2_d60",
+   "shift_k2_d80",
+   "shift_k4_d40",
+   "shift_k4_d60",
+   "shift_k4_d80",
+   "shift_k8_d40",
+   "shift_k8_d60",
+   "shift_k8_d80"
+  ]
+ },
+ "holm": {
+  "yontem": "Holm-Bonferroni, ailenin bütün testleri birlikte",
+  "test_sayisi": 79,
+  "en_buyuk_p_holm": 1.865244529707305e-24,
+  "anlamli_005": 79,
+  "testler": [
+   {
+    "senaryo": "emp",
+    "kural": "B0_noop",
+    "p": 6.081314568708484e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "emp",
+    "kural": "B1_kural",
+    "p": 6.0830269974718e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "emp",
+    "kural": "B2_greedy_substitute",
+    "p": 6.0830269974718e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "emp",
+    "kural": "B5_esik_ikame",
+    "p": 5.982724923249651e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "emp",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 5.982724923249651e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "hard1",
+    "kural": "B0_noop",
+    "p": 6.074925684519689e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "hard1",
+    "kural": "B1_kural",
+    "p": 2.680052015466096e-41,
+    "p_holm": 3.7520728216525344e-40
+   },
+   {
+    "senaryo": "hard1",
+    "kural": "B2_greedy_substitute",
+    "p": 2.680052015466096e-41,
+    "p_holm": 3.7520728216525344e-40
+   },
+   {
+    "senaryo": "hard1",
+    "kural": "B5_esik_ikame",
+    "p": 2.680052015466096e-41,
+    "p_holm": 3.7520728216525344e-40
+   },
+   {
+    "senaryo": "hard1",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 2.680052015466096e-41,
+    "p_holm": 3.7520728216525344e-40
+   },
+   {
+    "senaryo": "hard2",
+    "kural": "B0_noop",
+    "p": 6.079146172090683e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "hard2",
+    "kural": "B1_kural",
+    "p": 8.409880055726899e-48,
+    "p_holm": 1.3455808089163038e-46
+   },
+   {
+    "senaryo": "hard2",
+    "kural": "B2_greedy_substitute",
+    "p": 8.409880055726899e-48,
+    "p_holm": 1.3455808089163038e-46
+   },
+   {
+    "senaryo": "hard2",
+    "kural": "B5_esik_ikame",
+    "p": 2.259883906781698e-48,
+    "p_holm": 4.0677910322070563e-47
+   },
+   {
+    "senaryo": "hard2",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 2.259883906781698e-48,
+    "p_holm": 4.0677910322070563e-47
+   },
+   {
+    "senaryo": "hard3",
+    "kural": "B0_noop",
+    "p": 6.082113643190566e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "hard3",
+    "kural": "B1_kural",
+    "p": 7.359678483257865e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "hard3",
+    "kural": "B2_greedy_substitute",
+    "p": 7.359678483257865e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "hard3",
+    "kural": "B5_esik_ikame",
+    "p": 7.893289530101214e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "hard3",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 7.893289530101214e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam0",
+    "kural": "B1_kural",
+    "p": 6.082608360035344e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam0",
+    "kural": "B2_greedy_substitute",
+    "p": 6.082608360035344e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam0",
+    "kural": "B5_esik_ikame",
+    "p": 6.065240868706677e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam0",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 6.065240868706677e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam12",
+    "kural": "B0_noop",
+    "p": 6.082189750901536e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam12",
+    "kural": "B1_kural",
+    "p": 6.083217296572414e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam12",
+    "kural": "B2_greedy_substitute",
+    "p": 6.083217296572414e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam12",
+    "kural": "B5_esik_ikame",
+    "p": 5.368554454276705e-27,
+    "p_holm": 2.147421781710682e-26
+   },
+   {
+    "senaryo": "lam12",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 5.368554454276705e-27,
+    "p_holm": 2.147421781710682e-26
+   },
+   {
+    "senaryo": "lam2",
+    "kural": "B0_noop",
+    "p": 6.070973965768545e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam2",
+    "kural": "B1_kural",
+    "p": 6.083217296572414e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam2",
+    "kural": "B2_greedy_substitute",
+    "p": 6.083217296572414e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam2",
+    "kural": "B5_esik_ikame",
+    "p": 7.065904348027643e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam2",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 7.065904348027643e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam4",
+    "kural": "B0_noop",
+    "p": 6.078005215812257e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam4",
+    "kural": "B1_kural",
+    "p": 6.083255357094307e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam4",
+    "kural": "B2_greedy_substitute",
+    "p": 6.083255357094307e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam4",
+    "kural": "B5_esik_ikame",
+    "p": 1.0234038786964616e-39,
+    "p_holm": 8.187231029571693e-39
+   },
+   {
+    "senaryo": "lam4",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 1.0234038786964616e-39,
+    "p_holm": 8.187231029571693e-39
+   },
+   {
+    "senaryo": "lam6",
+    "kural": "B0_noop",
+    "p": 6.081162375738607e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam6",
+    "kural": "B1_kural",
+    "p": 6.0830269974718e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam6",
+    "kural": "B2_greedy_substitute",
+    "p": 6.0830269974718e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam6",
+    "kural": "B5_esik_ikame",
+    "p": 6.04224819178889e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "lam6",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 6.04224819178889e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "p10",
+    "kural": "B0_noop",
+    "p": 6.081428715891297e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "p10",
+    "kural": "B1_kural",
+    "p": 6.083407601521609e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "p10",
+    "kural": "B2_greedy_substitute",
+    "p": 6.083407601521609e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "p10",
+    "kural": "B5_esik_ikame",
+    "p": 7.369522427894631e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "p10",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 7.369522427894631e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "p2",
+    "kural": "B0_noop",
+    "p": 6.080819955236648e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "p2",
+    "kural": "B1_kural",
+    "p": 6.083293417850084e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "p2",
+    "kural": "B2_greedy_substitute",
+    "p": 6.083293417850084e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "p2",
+    "kural": "B5_esik_ikame",
+    "p": 5.982724923249651e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "p2",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 5.982724923249651e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "p20",
+    "kural": "B0_noop",
+    "p": 6.082265859548066e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "p20",
+    "kural": "B1_kural",
+    "p": 6.08314117623037e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "p20",
+    "kural": "B2_greedy_substitute",
+    "p": 6.08314117623037e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "p20",
+    "kural": "B5_esik_ikame",
+    "p": 3.268912830575709e-40,
+    "p_holm": 3.268912830575709e-39
+   },
+   {
+    "senaryo": "p20",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 3.268912830575709e-40,
+    "p_holm": 3.268912830575709e-39
+   },
+   {
+    "senaryo": "partial",
+    "kural": "B0_noop",
+    "p": 6.08097213978808e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "partial",
+    "kural": "B1_kural",
+    "p": 6.0830269974718e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "partial",
+    "kural": "B2_greedy_substitute",
+    "p": 6.0830269974718e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "partial",
+    "kural": "B5_esik_ikame",
+    "p": 9.326222648536526e-25,
+    "p_holm": 1.865244529707305e-24
+   },
+   {
+    "senaryo": "partial",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 9.326222648536526e-25,
+    "p_holm": 1.865244529707305e-24
+   },
+   {
+    "senaryo": "poisson",
+    "kural": "B0_noop",
+    "p": 6.082303914222235e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "poisson",
+    "kural": "B1_kural",
+    "p": 6.083369540063736e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "poisson",
+    "kural": "B2_greedy_substitute",
+    "p": 6.083483725138431e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "poisson",
+    "kural": "B5_esik_ikame",
+    "p": 4.354530707049485e-35,
+    "p_holm": 2.612718424229691e-34
+   },
+   {
+    "senaryo": "poisson",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 2.3651819619040856e-32,
+    "p_holm": 1.1825909809520429e-31
+   },
+   {
+    "senaryo": "tta14",
+    "kural": "B0_noop",
+    "p": 6.078841896511965e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "tta14",
+    "kural": "B1_kural",
+    "p": 6.083255357094307e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "tta14",
+    "kural": "B2_greedy_substitute",
+    "p": 6.083255357094307e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "tta14",
+    "kural": "B5_esik_ikame",
+    "p": 7.587128174832918e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "tta14",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 7.587128174832918e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "tta28",
+    "kural": "B0_noop",
+    "p": 6.078651731872672e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "tta28",
+    "kural": "B1_kural",
+    "p": 6.082874762401836e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "tta28",
+    "kural": "B2_greedy_substitute",
+    "p": 6.082874762401836e-51,
+    "p_holm": 4.7263526893672244e-49
+   },
+   {
+    "senaryo": "tta28",
+    "kural": "B5_esik_ikame",
+    "p": 1.919160788361591e-49,
+    "p_holm": 3.8383215767231825e-48
+   },
+   {
+    "senaryo": "tta28",
+    "kural": "B6_esik_hiyerarsi",
+    "p": 1.919160788361591e-49,
+    "p_holm": 3.8383215767231825e-48
+   }
+  ]
+ }
+}

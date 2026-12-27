@@ -1,0 +1,9 @@
+{
+ "uretici": "experiments/dp_rl_stok.py",
+ "senaryo": "det",
+ "n": 1,
+ "pencere": "58..119. günlerin sonu (yörünge noktaları 59..120)",
+ "maliyet": 1821.6000000000004,
+ "stok_gun": 564.0,
+ "stoksuz_firma_gun": 0.0
+}

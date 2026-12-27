@@ -1,0 +1,97 @@
+# Ajan ve B1 her gün karar verir. Stok maliyeti günlük stok düzeylerine göre hesaplanır.
+
+# Deterministik model rastgele sayı üretmez.
+# `empirical` seçeneğinde yalnızca talep miktarı rastgeledir ve ampirik dağılımdan çekilir.
+stochasticity: deterministic
+stokastisite:
+  # Bu değer Poisson dağılımında sipariş başına ortalama birim sayısıdır.
+  mean_order_size: 1
+  # `full` seçeneğinde kesinti başlangıcı, planlanan günün iki yanında bu kadar gün sapabilir.
+  disrupt_window_days: 3
+  # Ortalama sabitken gama dağılımının şekil parametresi arttıkça teslim süresinin değişkenliği azalır.
+  lt_gamma_shape_k: 4
+  # Bu dağılım sipariş miktarını belirler. Siparişlerin geliş süreci `talep` bölümünde tanımlanır.
+  demand_quantity_dist: poisson
+  # Her miktarın karşısında o miktarın olasılığı yer alır. Olasılıkların toplamı bir olmalıdır.
+  # En büyük sipariş hedef stok düzeyinin altındadır.
+  demand_pmf:
+    1: 0.7
+    2: 0.2
+    3: 0.1
+
+topoloji:
+  n_firms: 3
+  n_industries: 3
+  n_products: 3
+  n_markets: 3
+  n_common_suppliers: 1
+  n_substitute_flows: 3
+  n_tiers: 2
+talep:
+  demand_unit: 1
+  demand_period_days: 3
+  demand_distribution: deterministic
+  total_demand_per_market: 40
+  total_demand_all_markets: 120
+lead_time:
+  lt_supplier_factory: 2
+  lt_factory_customer: 4
+  lt_factory_factory: 4
+  lt_expected_max: 5
+  lt_inventory_transfer: 0
+  lt_production: 0
+envanter:
+  inventory_policy: order-up-to (s,S)
+  reorder_point_s: 2
+  target_inventory_S: 4
+  initial_stock: 4
+  backorder_allowed: false
+üretim:
+  capacity_constraint: false
+  bom_M1_per_product: 1
+  sub_rate_M_to_M: 1.0
+  capacity_boost_factor: 1.0
+disrupsiyon:
+  disrupt_node: common_supplier_S0
+  disrupt_start_date: '2023-03-05'
+  disrupt_start_day: 58
+  disrupt_recovery_duration: 60
+  disrupt_type: full_unavailability
+  disrupt_severity: 1.0
+tta:
+  tta_immediate: 0
+  tta_2_weeks: 14
+  tta_4_weeks: 28
+  tta_learned: learned
+adaptasyon:
+  adapt_priority_1: share_M1
+  adapt_priority_2: boost_capacity
+  adapt_priority_3: produce_substitute
+simülasyon:
+  sim_start_date: '2023-01-06'
+  sim_end_date: '2023-05-05'
+  sim_horizon_days: 120
+  sim_time_step: 1
+  sim_replications: 1
+metrik:
+  metric_primary: demand_fulfillment_count
+  baseline_no_disruption: 114
+  baseline_with_disruption: 78
+  ripple_loss_baseline: 36
+  backlog_start_offset: 12
+  service_level_target: 0.95
+maliyet:
+  cost_holding_per_unit_day: 1.0
+  cost_lost_sale_per_unit: 5.0
+  cost_substitute_premium: 1.2
+odul:
+  # Her ikame birimi için `cost_substitute_premium` tutarında ek maliyet uygulanır.
+  substitute_premium_enabled: true
+  viability_enabled: true
+  viability_weight: 8.0
+
+karar:
+  step_days: 1
+  # Talep dönemindeki konum gözleme sinüs ve kosinüs olarak eklenir.
+  phase_feature: true
+  b1_loop_days: 1

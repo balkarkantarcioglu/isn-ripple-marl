@@ -1,0 +1,808 @@
+# Bu deney dosyasını `scripts/g10_spec_uret.py` üretir.
+name: g10
+out_root: data/campaign/g10
+config_overrides:
+  uretim.p_yenileme: hedefe_tamamla
+  karar.b1_zaman: gun_basi
+  disrupsiyon.pencere_baslangici: gercek
+  envanter.kayip_tedarik: dusulur
+  envanter.toparlanma_kontrolu: true
+  uretim.dogrudan_uretim: her_zaman
+  stokastisite.rng_akislari: ayri
+  karar.eylem_kumesi: bekle_ikame
+  karar.merkezi_eylem: firma_basina
+  karar.uyum_herkese: true
+  gozlem.yoldaki: true
+  stokastisite.ilk_bolum: akistan
+  envanter.ikame_stogu: ayri
+timesteps: 600000
+rollout: 2048
+torch_threads: 1
+joint_max_parallel: 2
+train_seeds:
+  start: 0
+  n: 100
+eval_seeds:
+  start: 0
+  n: 300
+reference_policies:
+- B0_noop
+- B1_kural
+- B2_greedy_substitute
+- B5_esik_ikame
+- B6_esik_hiyerarsi
+tuning_seeds:
+  start: 500000
+  n: 100
+ctde_guncelleme: sb3
+dp_cap_inv: 14
+dp_cap_order: 6
+rl_policies:
+- name: B4_central
+  algo: b4
+  info_sharing: local
+  timesteps: 200000
+- name: IPPO_local
+  algo: ippo
+  info_sharing: local
+  timesteps: 600000
+- name: IPPO_shared
+  algo: ippo
+  info_sharing: shared
+  timesteps: 600000
+- name: MAPPO_ctde
+  algo: mappo
+  info_sharing: local
+  timesteps: 600000
+- name: IPPO_ctrl
+  algo: ippo_ctde
+  info_sharing: local
+  timesteps: 600000
+- name: B4_central_2x
+  algo: b4
+  info_sharing: local
+  timesteps: 400000
+- name: IPPO_local_2x
+  algo: ippo
+  info_sharing: local
+  timesteps: 1200000
+- name: IPPO_shared_2x
+  algo: ippo
+  info_sharing: shared
+  timesteps: 1200000
+- name: MAPPO_ctde_2x
+  algo: mappo
+  info_sharing: local
+  timesteps: 1200000
+- name: IPPO_ctrl_2x
+  algo: ippo_ctde
+  info_sharing: local
+  timesteps: 1200000
+- name: B4_central__lr1e-4
+  algo: b4
+  info_sharing: local
+  timesteps: 200000
+  hp: &id001
+    learning_rate: 0.0001
+- name: B4_central__lr3e-4
+  algo: b4
+  info_sharing: local
+  timesteps: 200000
+  hp: &id002 {}
+- name: B4_central__lr1e-3
+  algo: b4
+  info_sharing: local
+  timesteps: 200000
+  hp: &id003
+    learning_rate: 0.001
+- name: B4_central__lr1e-4_ent01
+  algo: b4
+  info_sharing: local
+  timesteps: 200000
+  hp: &id004
+    learning_rate: 0.0001
+    ent_coef: 0.01
+- name: B4_central__lr3e-4_ent01
+  algo: b4
+  info_sharing: local
+  timesteps: 200000
+  hp: &id005
+    ent_coef: 0.01
+- name: B4_central__lr1e-3_ent01
+  algo: b4
+  info_sharing: local
+  timesteps: 200000
+  hp: &id006
+    learning_rate: 0.001
+    ent_coef: 0.01
+- name: B4_central__parti256
+  algo: b4
+  info_sharing: local
+  timesteps: 200000
+  hp: &id007
+    batch_size: 256
+- name: B4_central__tur5
+  algo: b4
+  info_sharing: local
+  timesteps: 200000
+  hp: &id008
+    n_epochs: 5
+- name: B4_central__ag32
+  algo: b4
+  info_sharing: local
+  timesteps: 200000
+  hp: &id009
+    ag: 32
+- name: B4_central__ag128
+  algo: b4
+  info_sharing: local
+  timesteps: 200000
+  hp: &id010
+    ag: 128
+- name: B4_central__iskontosuz
+  algo: b4
+  info_sharing: local
+  timesteps: 200000
+  hp: &id011
+    gamma: 1.0
+- name: IPPO_local__lr1e-4
+  algo: ippo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id001
+- name: IPPO_local__lr3e-4
+  algo: ippo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id002
+- name: IPPO_local__lr1e-3
+  algo: ippo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id003
+- name: IPPO_local__lr1e-4_ent01
+  algo: ippo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id004
+- name: IPPO_local__lr3e-4_ent01
+  algo: ippo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id005
+- name: IPPO_local__lr1e-3_ent01
+  algo: ippo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id006
+- name: IPPO_local__parti256
+  algo: ippo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id007
+- name: IPPO_local__tur5
+  algo: ippo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id008
+- name: IPPO_local__ag32
+  algo: ippo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id009
+- name: IPPO_local__ag128
+  algo: ippo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id010
+- name: IPPO_local__iskontosuz
+  algo: ippo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id011
+- name: IPPO_shared__lr1e-4
+  algo: ippo
+  info_sharing: shared
+  timesteps: 600000
+  hp: *id001
+- name: IPPO_shared__lr3e-4
+  algo: ippo
+  info_sharing: shared
+  timesteps: 600000
+  hp: *id002
+- name: IPPO_shared__lr1e-3
+  algo: ippo
+  info_sharing: shared
+  timesteps: 600000
+  hp: *id003
+- name: IPPO_shared__lr1e-4_ent01
+  algo: ippo
+  info_sharing: shared
+  timesteps: 600000
+  hp: *id004
+- name: IPPO_shared__lr3e-4_ent01
+  algo: ippo
+  info_sharing: shared
+  timesteps: 600000
+  hp: *id005
+- name: IPPO_shared__lr1e-3_ent01
+  algo: ippo
+  info_sharing: shared
+  timesteps: 600000
+  hp: *id006
+- name: IPPO_shared__parti256
+  algo: ippo
+  info_sharing: shared
+  timesteps: 600000
+  hp: *id007
+- name: IPPO_shared__tur5
+  algo: ippo
+  info_sharing: shared
+  timesteps: 600000
+  hp: *id008
+- name: IPPO_shared__ag32
+  algo: ippo
+  info_sharing: shared
+  timesteps: 600000
+  hp: *id009
+- name: IPPO_shared__ag128
+  algo: ippo
+  info_sharing: shared
+  timesteps: 600000
+  hp: *id010
+- name: IPPO_shared__iskontosuz
+  algo: ippo
+  info_sharing: shared
+  timesteps: 600000
+  hp: *id011
+- name: MAPPO_ctde__lr1e-4
+  algo: mappo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id001
+- name: MAPPO_ctde__lr3e-4
+  algo: mappo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id002
+- name: MAPPO_ctde__lr1e-3
+  algo: mappo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id003
+- name: MAPPO_ctde__lr1e-4_ent01
+  algo: mappo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id004
+- name: MAPPO_ctde__lr3e-4_ent01
+  algo: mappo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id005
+- name: MAPPO_ctde__lr1e-3_ent01
+  algo: mappo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id006
+- name: MAPPO_ctde__parti256
+  algo: mappo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id007
+- name: MAPPO_ctde__tur5
+  algo: mappo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id008
+- name: MAPPO_ctde__ag32
+  algo: mappo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id009
+- name: MAPPO_ctde__ag128
+  algo: mappo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id010
+- name: MAPPO_ctde__iskontosuz
+  algo: mappo
+  info_sharing: local
+  timesteps: 600000
+  hp: *id011
+- name: IPPO_ctrl__lr1e-4
+  algo: ippo_ctde
+  info_sharing: local
+  timesteps: 600000
+  hp: *id001
+- name: IPPO_ctrl__lr3e-4
+  algo: ippo_ctde
+  info_sharing: local
+  timesteps: 600000
+  hp: *id002
+- name: IPPO_ctrl__lr1e-3
+  algo: ippo_ctde
+  info_sharing: local
+  timesteps: 600000
+  hp: *id003
+- name: IPPO_ctrl__lr1e-4_ent01
+  algo: ippo_ctde
+  info_sharing: local
+  timesteps: 600000
+  hp: *id004
+- name: IPPO_ctrl__lr3e-4_ent01
+  algo: ippo_ctde
+  info_sharing: local
+  timesteps: 600000
+  hp: *id005
+- name: IPPO_ctrl__lr1e-3_ent01
+  algo: ippo_ctde
+  info_sharing: local
+  timesteps: 600000
+  hp: *id006
+- name: IPPO_ctrl__parti256
+  algo: ippo_ctde
+  info_sharing: local
+  timesteps: 600000
+  hp: *id007
+- name: IPPO_ctrl__tur5
+  algo: ippo_ctde
+  info_sharing: local
+  timesteps: 600000
+  hp: *id008
+- name: IPPO_ctrl__ag32
+  algo: ippo_ctde
+  info_sharing: local
+  timesteps: 600000
+  hp: *id009
+- name: IPPO_ctrl__ag128
+  algo: ippo_ctde
+  info_sharing: local
+  timesteps: 600000
+  hp: *id010
+- name: IPPO_ctrl__iskontosuz
+  algo: ippo_ctde
+  info_sharing: local
+  timesteps: 600000
+  hp: *id011
+scenarios:
+- key: emp
+  phase: 1
+  label: Ana senaryo (ampirik talep)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: empirical
+  exact:
+  - oracle
+  - dp_serbest
+  - dp_serbest_o
+  - dp_rl
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: hard1
+  phase: 2
+  label: İkame kapasitesi 3 günde 1 birim (ampirik)
+  base_config: configs/baseline_daily_hard1.yaml
+  stochasticity: empirical
+  exact:
+  - oracle
+  - dp_serbest
+  - dp_serbest_o
+  - dp_rl
+  exact_joint: true
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: hard2
+  phase: 2
+  label: İkame kapasitesi 3 günde 2 birim (ampirik)
+  base_config: configs/baseline_daily_hard2.yaml
+  stochasticity: empirical
+  exact:
+  - oracle
+  - dp_serbest
+  - dp_serbest_o
+  - dp_rl
+  exact_joint: true
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: hard3
+  phase: 2
+  label: İkame kapasitesi 3 günde 3 birim (ampirik)
+  base_config: configs/baseline_daily_hard3.yaml
+  stochasticity: empirical
+  exact:
+  - oracle
+  - dp_serbest
+  - dp_serbest_o
+  - dp_rl
+  exact_joint: true
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: partial
+  phase: 3
+  label: Kısmi karşılama (ampirik)
+  base_config: configs/baseline_daily_partial.yaml
+  stochasticity: empirical
+  exact:
+  - oracle
+  - dp_serbest
+  - dp_serbest_o
+  - dp_rl
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: poisson
+  phase: 3
+  label: Poisson talep
+  base_config: configs/baseline_daily.yaml
+  stochasticity: demand_only
+  exact:
+  - oracle
+  - dp_serbest
+  - dp_serbest_o
+  - dp_rl
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: full
+  phase: 3
+  label: Tam rassallık (talep, kesinti başlangıcı ve teslim süresi)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: full
+  exact: []
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: lam0
+  phase: 4
+  label: λ=0 (ampirik)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: empirical
+  overrides:
+    odul.viability_weight: 0.0
+  exact:
+  - oracle
+  - dp_serbest
+  - dp_serbest_o
+  - dp_rl
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: lam2
+  phase: 4
+  label: λ=2 (ampirik)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: empirical
+  overrides:
+    odul.viability_weight: 2.0
+  exact:
+  - oracle
+  - dp_serbest
+  - dp_serbest_o
+  - dp_rl
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: lam4
+  phase: 4
+  label: λ=4 (ampirik)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: empirical
+  overrides:
+    odul.viability_weight: 4.0
+  exact:
+  - oracle
+  - dp_serbest
+  - dp_serbest_o
+  - dp_rl
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: lam6
+  phase: 4
+  label: λ=6 (ampirik)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: empirical
+  overrides:
+    odul.viability_weight: 6.0
+  exact:
+  - oracle
+  - dp_serbest
+  - dp_serbest_o
+  - dp_rl
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: lam12
+  phase: 4
+  label: λ=12 (ampirik)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: empirical
+  overrides:
+    odul.viability_weight: 12.0
+  exact:
+  - oracle
+  - dp_serbest
+  - dp_serbest_o
+  - dp_rl
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: det
+  phase: 5
+  label: Deterministik senaryo (günlük kararlar)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: deterministic
+  eval_seeds:
+  - 0
+  exact:
+  - oracle
+  - dp_serbest
+  - dp_serbest_o
+  - dp_rl
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: tta14
+  phase: 7
+  label: Uyum süresi 14 gün (ampirik)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: empirical
+  overrides:
+    tta.uyum_suresi: 14
+  exact:
+  - dp_rl
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: tta28
+  phase: 7
+  label: Uyum süresi 28 gün (ampirik)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: empirical
+  overrides:
+    tta.uyum_suresi: 28
+  exact:
+  - dp_rl
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: det_tta14
+  phase: 7
+  label: Uyum süresi 14 gün (deterministik)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: deterministic
+  eval_seeds:
+  - 0
+  overrides:
+    tta.uyum_suresi: 14
+  exact:
+  - dp_rl
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: det_tta28
+  phase: 7
+  label: Uyum süresi 28 gün (deterministik)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: deterministic
+  eval_seeds:
+  - 0
+  overrides:
+    tta.uyum_suresi: 28
+  exact:
+  - dp_rl
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+- key: emp_2x
+  phase: 8
+  label: Ana senaryo (ampirik talep), iki kat eğitim bütçesi
+  base_config: configs/baseline_daily.yaml
+  stochasticity: empirical
+  exact: []
+  train_n: 30
+  policies:
+  - B4_central_2x
+  - IPPO_local_2x
+  - IPPO_shared_2x
+  - MAPPO_ctde_2x
+  - IPPO_ctrl_2x
+  reference_policies: []
+- key: hard2_2x
+  phase: 8
+  label: İkame kapasitesi 3 günde 2 birim (ampirik), iki kat eğitim bütçesi
+  base_config: configs/baseline_daily_hard2.yaml
+  stochasticity: empirical
+  exact: []
+  train_n: 30
+  policies:
+  - B4_central_2x
+  - IPPO_local_2x
+  - IPPO_shared_2x
+  - MAPPO_ctde_2x
+  - IPPO_ctrl_2x
+  reference_policies: []
+- key: p2
+  phase: 9
+  label: Kayıp satış cezası p=2 (ampirik)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: empirical
+  exact:
+  - dp_rl
+  train_n: 30
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+  overrides:
+    maliyet.cost_lost_sale_per_unit: 2.0
+- key: p10
+  phase: 9
+  label: Kayıp satış cezası p=10 (ampirik)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: empirical
+  exact:
+  - dp_rl
+  train_n: 30
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+  overrides:
+    maliyet.cost_lost_sale_per_unit: 10.0
+- key: p20
+  phase: 9
+  label: Kayıp satış cezası p=20 (ampirik)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: empirical
+  exact:
+  - dp_rl
+  train_n: 30
+  policies:
+  - B4_central
+  - IPPO_local
+  - IPPO_shared
+  - MAPPO_ctde
+  - IPPO_ctrl
+  overrides:
+    maliyet.cost_lost_sale_per_unit: 20.0
+- key: emp_hp
+  phase: 10
+  label: Hiperparametre araması (doğrulama kümesi)
+  base_config: configs/baseline_daily.yaml
+  stochasticity: empirical
+  exact: []
+  train_n: 10
+  eval_seeds:
+    start: 600000
+    n: 100
+  policies:
+  - B4_central__lr1e-4
+  - B4_central__lr3e-4
+  - B4_central__lr1e-3
+  - B4_central__lr1e-4_ent01
+  - B4_central__lr3e-4_ent01
+  - B4_central__lr1e-3_ent01
+  - B4_central__parti256
+  - B4_central__tur5
+  - B4_central__ag32
+  - B4_central__ag128
+  - B4_central__iskontosuz
+  - IPPO_local__lr1e-4
+  - IPPO_local__lr3e-4
+  - IPPO_local__lr1e-3
+  - IPPO_local__lr1e-4_ent01
+  - IPPO_local__lr3e-4_ent01
+  - IPPO_local__lr1e-3_ent01
+  - IPPO_local__parti256
+  - IPPO_local__tur5
+  - IPPO_local__ag32
+  - IPPO_local__ag128
+  - IPPO_local__iskontosuz
+  - IPPO_shared__lr1e-4
+  - IPPO_shared__lr3e-4
+  - IPPO_shared__lr1e-3
+  - IPPO_shared__lr1e-4_ent01
+  - IPPO_shared__lr3e-4_ent01
+  - IPPO_shared__lr1e-3_ent01
+  - IPPO_shared__parti256
+  - IPPO_shared__tur5
+  - IPPO_shared__ag32
+  - IPPO_shared__ag128
+  - IPPO_shared__iskontosuz
+  - MAPPO_ctde__lr1e-4
+  - MAPPO_ctde__lr3e-4
+  - MAPPO_ctde__lr1e-3
+  - MAPPO_ctde__lr1e-4_ent01
+  - MAPPO_ctde__lr3e-4_ent01
+  - MAPPO_ctde__lr1e-3_ent01
+  - MAPPO_ctde__parti256
+  - MAPPO_ctde__tur5
+  - MAPPO_ctde__ag32
+  - MAPPO_ctde__ag128
+  - MAPPO_ctde__iskontosuz
+  - IPPO_ctrl__lr1e-4
+  - IPPO_ctrl__lr3e-4
+  - IPPO_ctrl__lr1e-3
+  - IPPO_ctrl__lr1e-4_ent01
+  - IPPO_ctrl__lr3e-4_ent01
+  - IPPO_ctrl__lr1e-3_ent01
+  - IPPO_ctrl__parti256
+  - IPPO_ctrl__tur5
+  - IPPO_ctrl__ag32
+  - IPPO_ctrl__ag128
+  - IPPO_ctrl__iskontosuz
+  reference_policies: []
+shift:
+  phase: 6
+  source_scenario: emp
+  k_grid:
+  - 2
+  - 4
+  - 8
+  dur_grid:
+  - 40
+  - 60
+  - 80
+  eval_seeds:
+    start: 0
+    n: 300

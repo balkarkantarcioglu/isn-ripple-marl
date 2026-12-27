@@ -1,0 +1,221 @@
+{
+ "scen": "hard2",
+ "butce": 2,
+ "n_deg": 300,
+ "dp_rl_ortak": {
+  "maliyet_ort": 2009.9686666666666,
+  "karar_gunu_bolum_basina": 60.0,
+  "uygun_firma_karar_bolum_basina": 91.96,
+  "uygunken_ikame_orani": 0.22440916340437872,
+  "ayni_yerel_durum_cift_sayisi_bolum_basina": 8.066666666666666,
+  "ayni_yerel_durumda_farkli_eylem_orani": 0.5128099173553718,
+  "farkli_eylemde_ikame_isteyen_firma_sirasi": [
+   9,
+   417,
+   815
+  ],
+  "en_az_iki_uygun_firma_gun_bolum_basina": 34.49666666666667,
+  "o_gunlerde_karisik_eylem_orani": 0.5079717847134989,
+  "karar_otekilere_bagli_pay": 0.5296143250688705,
+  "karar_otekilerin_stokuna_bagli_pay": 0.27696824706394085,
+  "karar_otekilerin_yoldaki_birimine_bagli_pay": 0.11215021023633463,
+  "ikame_kararlarinda_otekilere_bagli_pay": 0.5335163947665966,
+  "bagimlilik_olculen_karar": 27588,
+  "teslim_bolum_basina": 39.526666666666664,
+  "teslim_firma_bolum_basina": [
+   12.346666666666666,
+   13.3,
+   13.88
+  ],
+  "teslim_firma_payi": [
+   0.31236296171361105,
+   0.3364817001180638,
+   0.35115533816832517
+  ],
+  "istek_firma_bolum_basina": [
+   24.226666666666667,
+   26.1,
+   27.87
+  ],
+  "istek_sayisi_firma_bolum_basina": [
+   6.1866666666666665,
+   6.796666666666667,
+   7.653333333333333
+  ],
+  "karsilanma_orani_firma": [
+   0.5096312603192075,
+   0.5095785440613027,
+   0.4980265518478651
+  ],
+  "istek_basina_teslim": 1.915361007914715,
+  "istek_basina_istenen": 3.789210143757067,
+  "varis_turu_payi": {
+   "tam": 0.036343078662574704,
+   "kismi": 0.9213374252947828,
+   "sifir": 0.04231949604264255
+  },
+  "teslim_periyot_gunu_payi": [
+   0.7468375780064092,
+   0.024793388429752067,
+   0.22836903356383875
+  ],
+  "istek_varis_periyot_gunu_payi": [
+   0.7528027622660812,
+   0.0245534762777612,
+   0.22264376145615755
+  ],
+  "istek_acilis_gunu_faz_payi": [
+   0.7152317880794702,
+   0.023744144726215475,
+   0.2610240671943143
+  ],
+  "istek_miktari_dagilimi": {
+   "2": 0.07866257470521724,
+   "3": 0.053464706832498786,
+   "4": 0.867872718462284
+  },
+  "istek_ani_stok_dagilimi": {
+   "0": 0.10692941366499757,
+   "1": 0.3664997577128089,
+   "2": 0.22581166209013084,
+   "3": 0.12372799224680989,
+   "4": 0.07817800032304958,
+   "5": 0.053464706832498786,
+   "6": 0.04538846712970441
+  },
+  "periyot_kullanim_dagilimi": {
+   "0": 0.011833333333333333,
+   "2": 0.9881666666666666
+  },
+  "periyot_kullanim_ort": 1.9763333333333333,
+  "butce_tam_kullanilan_periyot_payi": 0.9881666666666666,
+  "ilk_istek_gunu_firma_ort": [
+   63.63666666666666,
+   62.11,
+   60.94
+  ],
+  "gozlem": {
+   "n": 6191,
+   "gozlenen_ile_varis_gunu_butcesi_farkli": 0.6528832175738976,
+   "istek_ve_varis_ayni_periyotta": 0.0,
+   "sayi_esit_ama_baska_periyot": 0.3471167824261024,
+   "gozlem_yeter_dedi_eksik_geldi": 0.04231949604264255,
+   "gozlem_yetmez_dedi_tam_geldi": 0.0008076239702794379
+  },
+  "erisilebilir_ortak_durumlarda_otekilere_bagli_pay": 0.5269333357485407,
+  "saglama": {
+   "ortam_maliyet_ort": 2009.9686666666666,
+   "model_maliyet_ort": 2009.9686666666666,
+   "bolum_bazinda_en_buyuk_fark": 0.0,
+   "durum_uyumsuzlugu": 0,
+   "beklenen": 2006.3448,
+   "cozum_s": 73.28575420300001
+  }
+ },
+ "acgozlu": {
+  "maliyet_ort": 2212.812,
+  "karar_gunu_bolum_basina": 60.0,
+  "uygun_firma_karar_bolum_basina": 40.06666666666667,
+  "uygunken_ikame_orani": 1.0,
+  "ayni_yerel_durum_cift_sayisi_bolum_basina": 2.6333333333333333,
+  "ayni_yerel_durumda_farkli_eylem_orani": 0.0,
+  "farkli_eylemde_ikame_isteyen_firma_sirasi": [
+   0,
+   0,
+   0
+  ],
+  "en_az_iki_uygun_firma_gun_bolum_basina": 9.573333333333334,
+  "o_gunlerde_karisik_eylem_orani": 0.0,
+  "karar_otekilere_bagli_pay": null,
+  "karar_otekilerin_stokuna_bagli_pay": null,
+  "karar_otekilerin_yoldaki_birimine_bagli_pay": null,
+  "ikame_kararlarinda_otekilere_bagli_pay": null,
+  "bagimlilik_olculen_karar": 0,
+  "teslim_bolum_basina": 35.99333333333333,
+  "teslim_firma_bolum_basina": [
+   15.58,
+   13.006666666666666,
+   7.406666666666666
+  ],
+  "teslim_firma_payi": [
+   0.4328579366549361,
+   0.3613632154102612,
+   0.20577884793480275
+  ],
+  "istek_firma_bolum_basina": [
+   41.083333333333336,
+   43.403333333333336,
+   44.20666666666666
+  ],
+  "istek_sayisi_firma_bolum_basina": [
+   13.07,
+   13.35,
+   13.646666666666667
+  ],
+  "karsilanma_orani_firma": [
+   0.37922920892494927,
+   0.2996697642270179,
+   0.16754637309606393
+  ],
+  "istek_basina_teslim": 0.8983361064891847,
+  "istek_basina_istenen": 3.2119800332778703,
+  "varis_turu_payi": {
+   "tam": 0.17121464226289518,
+   "kismi": 0.2779534109816972,
+   "sifir": 0.5508319467554077
+  },
+  "teslim_periyot_gunu_payi": [
+   0.4980551954065568,
+   0.3572883867382849,
+   0.14465641785515837
+  ],
+  "istek_varis_periyot_gunu_payi": [
+   0.3259169084127642,
+   0.3810091172813925,
+   0.29307397430584337
+  ],
+  "istek_acilis_gunu_faz_payi": [
+   0.31647254575707157,
+   0.39442595673876873,
+   0.28910149750415975
+  ],
+  "istek_miktari_dagilimi": {
+   "2": 0.35823627287853577,
+   "3": 0.07154742096505824,
+   "4": 0.570216306156406
+  },
+  "istek_ani_stok_dagilimi": {
+   "0": 0.2764559068219634,
+   "1": 0.09550748752079867,
+   "2": 0.19792013311148088,
+   "3": 0.13377703826955076,
+   "4": 0.13469217970049918,
+   "5": 0.07154742096505824,
+   "6": 0.09009983361064892
+  },
+  "periyot_kullanim_dagilimi": {
+   "0": 0.10016666666666667,
+   "2": 0.8998333333333334
+  },
+  "periyot_kullanim_ort": 1.7996666666666667,
+  "butce_tam_kullanilan_periyot_payi": 0.8998333333333334,
+  "ilk_istek_gunu_firma_ort": [
+   59.8,
+   59.8,
+   59.75333333333333
+  ],
+  "gozlem": {
+   "n": 12020,
+   "gozlenen_ile_varis_gunu_butcesi_farkli": 0.5218801996672213,
+   "istek_ve_varis_ayni_periyotta": 0.0,
+   "sayi_esit_ama_baska_periyot": 0.4781198003327787,
+   "gozlem_yeter_dedi_eksik_geldi": 0.1057404326123128,
+   "gozlem_yetmez_dedi_tam_geldi": 0.07695507487520799
+  },
+  "saglama": {
+   "ortam_maliyet_ort": 2212.812,
+   "model_maliyet_ort": 2212.812,
+   "durum_uyumsuzlugu": 0
+  }
+ }
+}

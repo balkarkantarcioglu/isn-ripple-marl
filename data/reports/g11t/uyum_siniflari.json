@@ -1,0 +1,1185 @@
+{
+ "tta14": {
+  "ertelemeli_ikame": 1947.698,
+  "sinif_sayisi": {
+   "kural_alti": 42,
+   "ara": 36,
+   "hemen": 12
+  },
+  "sinif_yontem": {
+   "ara": {
+    "IPPO_local": 17,
+    "IPPO_shared": 11,
+    "MAPPO_ctde": 8
+   },
+   "hemen": {
+    "IPPO_local": 5,
+    "MAPPO_ctde": 5,
+    "IPPO_shared": 2
+   },
+   "kural_alti": {
+    "IPPO_shared": 17,
+    "MAPPO_ctde": 17,
+    "IPPO_local": 8
+   }
+  },
+  "sinif_maliyet": {
+   "ara": [
+    1947.698,
+    2344.6827
+   ],
+   "hemen": [
+    2176.8347,
+    2176.8347
+   ],
+   "kural_alti": [
+    1921.3087,
+    1940.108
+   ]
+  },
+  "kuraldan_dusuk": 42,
+  "modeller": [
+   {
+    "yontem": "IPPO_local",
+    "tohum": 0,
+    "maliyet": 2298.484,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 1,
+    "maliyet": 2176.8347,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 2,
+    "maliyet": 2303.1593,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 3,
+    "maliyet": 2307.8507,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 4,
+    "maliyet": 2199.8233,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 5,
+    "maliyet": 1985.36,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 6,
+    "maliyet": 2291.2833,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 7,
+    "maliyet": 2257.97,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 8,
+    "maliyet": 1922.1887,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 9,
+    "maliyet": 2170.5987,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 10,
+    "maliyet": 2310.0587,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 11,
+    "maliyet": 2176.8347,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 12,
+    "maliyet": 1922.1887,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 13,
+    "maliyet": 1974.6067,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 14,
+    "maliyet": 2018.5193,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 15,
+    "maliyet": 2305.612,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 16,
+    "maliyet": 1921.362,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 17,
+    "maliyet": 1948.7513,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 18,
+    "maliyet": 1927.27,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 19,
+    "maliyet": 2312.628,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 20,
+    "maliyet": 1947.698,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 21,
+    "maliyet": 2176.8347,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 22,
+    "maliyet": 2098.8287,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 23,
+    "maliyet": 2176.8347,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 24,
+    "maliyet": 1921.362,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 25,
+    "maliyet": 2275.9907,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 26,
+    "maliyet": 1921.362,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 27,
+    "maliyet": 1928.944,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 28,
+    "maliyet": 2176.8347,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 29,
+    "maliyet": 1933.4847,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 0,
+    "maliyet": 2176.8347,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 1,
+    "maliyet": 1922.1887,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 2,
+    "maliyet": 2145.454,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 3,
+    "maliyet": 1948.6427,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 4,
+    "maliyet": 1930.92,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 5,
+    "maliyet": 1963.1373,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 6,
+    "maliyet": 1921.8153,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 7,
+    "maliyet": 2293.294,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 8,
+    "maliyet": 1921.362,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 9,
+    "maliyet": 1940.108,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 10,
+    "maliyet": 1927.1493,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 11,
+    "maliyet": 1925.202,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 12,
+    "maliyet": 2260.7073,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 13,
+    "maliyet": 1937.332,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 14,
+    "maliyet": 1921.3087,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 15,
+    "maliyet": 2308.986,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 16,
+    "maliyet": 2176.8347,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 17,
+    "maliyet": 1923.922,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 18,
+    "maliyet": 2344.6827,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 19,
+    "maliyet": 1923.518,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 20,
+    "maliyet": 1931.3673,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 21,
+    "maliyet": 1933.0373,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 22,
+    "maliyet": 2175.638,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 23,
+    "maliyet": 1921.7887,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 24,
+    "maliyet": 1939.7287,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 25,
+    "maliyet": 2175.1453,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 26,
+    "maliyet": 1948.994,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 27,
+    "maliyet": 1975.5453,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 28,
+    "maliyet": 1924.2127,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 29,
+    "maliyet": 1921.7753,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 0,
+    "maliyet": 1938.4247,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 1,
+    "maliyet": 2176.8347,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 2,
+    "maliyet": 1933.9693,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 3,
+    "maliyet": 2179.9607,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 4,
+    "maliyet": 1958.396,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 5,
+    "maliyet": 1922.1887,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 6,
+    "maliyet": 2163.944,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 7,
+    "maliyet": 1925.6287,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 8,
+    "maliyet": 1935.618,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 9,
+    "maliyet": 1989.2933,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 10,
+    "maliyet": 1954.4113,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 11,
+    "maliyet": 1924.1633,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 12,
+    "maliyet": 2176.8347,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 13,
+    "maliyet": 1922.0553,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 14,
+    "maliyet": 1973.682,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 15,
+    "maliyet": 1928.624,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 16,
+    "maliyet": 2176.8347,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 17,
+    "maliyet": 1937.348,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 18,
+    "maliyet": 1930.0553,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 19,
+    "maliyet": 1924.0613,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 20,
+    "maliyet": 1921.362,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 21,
+    "maliyet": 1921.362,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 22,
+    "maliyet": 1921.362,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 23,
+    "maliyet": 1921.362,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 24,
+    "maliyet": 1921.362,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 25,
+    "maliyet": 1921.7753,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 26,
+    "maliyet": 1956.194,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 27,
+    "maliyet": 2176.8347,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 28,
+    "maliyet": 1973.6427,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 29,
+    "maliyet": 2176.8347,
+    "sinif": "hemen"
+   }
+  ]
+ },
+ "tta28": {
+  "ertelemeli_ikame": 2168.9347,
+  "sinif_sayisi": {
+   "hemen": 37,
+   "hic": 21,
+   "tek_istek": 16,
+   "ara": 9,
+   "kural_alti": 7
+  },
+  "sinif_yontem": {
+   "ara": {
+    "MAPPO_ctde": 5,
+    "IPPO_shared": 3,
+    "IPPO_local": 1
+   },
+   "hemen": {
+    "IPPO_local": 16,
+    "MAPPO_ctde": 11,
+    "IPPO_shared": 10
+   },
+   "hic": {
+    "IPPO_local": 11,
+    "IPPO_shared": 5,
+    "MAPPO_ctde": 5
+   },
+   "kural_alti": {
+    "MAPPO_ctde": 6,
+    "IPPO_shared": 1
+   },
+   "tek_istek": {
+    "IPPO_shared": 11,
+    "MAPPO_ctde": 3,
+    "IPPO_local": 2
+   }
+  },
+  "sinif_maliyet": {
+   "ara": [
+    2176.5,
+    2365.6713
+   ],
+   "hemen": [
+    2294.7567,
+    2294.7567
+   ],
+   "hic": [
+    2687.6033,
+    2687.6033
+   ],
+   "kural_alti": [
+    2150.468,
+    2162.4873
+   ],
+   "tek_istek": [
+    2515.4333,
+    2516.0127
+   ]
+  },
+  "kuraldan_dusuk": 7,
+  "modeller": [
+   {
+    "yontem": "IPPO_local",
+    "tohum": 0,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 1,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 2,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 3,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 4,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 5,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 6,
+    "maliyet": 2515.4333,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 7,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 8,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 9,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 10,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 11,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 12,
+    "maliyet": 2516.0127,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 13,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 14,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 15,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 16,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 17,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 18,
+    "maliyet": 2276.0727,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 19,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 20,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 21,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 22,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 23,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 24,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 25,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 26,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 27,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 28,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_local",
+    "tohum": 29,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 0,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 1,
+    "maliyet": 2516.0127,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 2,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 3,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 4,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 5,
+    "maliyet": 2239.4933,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 6,
+    "maliyet": 2515.694,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 7,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 8,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 9,
+    "maliyet": 2516.0127,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 10,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 11,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 12,
+    "maliyet": 2516.0127,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 13,
+    "maliyet": 2516.0127,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 14,
+    "maliyet": 2515.4333,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 15,
+    "maliyet": 2516.0127,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 16,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 17,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 18,
+    "maliyet": 2152.5747,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 19,
+    "maliyet": 2294.0287,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 20,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 21,
+    "maliyet": 2516.0127,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 22,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 23,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 24,
+    "maliyet": 2359.8767,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 25,
+    "maliyet": 2515.4333,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 26,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 27,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 28,
+    "maliyet": 2515.4333,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "IPPO_shared",
+    "tohum": 29,
+    "maliyet": 2515.654,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 0,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 1,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 2,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 3,
+    "maliyet": 2190.4873,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 4,
+    "maliyet": 2290.3887,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 5,
+    "maliyet": 2176.5,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 6,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 7,
+    "maliyet": 2515.694,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 8,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 9,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 10,
+    "maliyet": 2150.468,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 11,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 12,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 13,
+    "maliyet": 2162.4873,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 14,
+    "maliyet": 2152.5747,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 15,
+    "maliyet": 2156.7353,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 16,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 17,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 18,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 19,
+    "maliyet": 2154.8493,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 20,
+    "maliyet": 2152.5747,
+    "sinif": "kural_alti"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 21,
+    "maliyet": 2516.0127,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 22,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 23,
+    "maliyet": 2687.6033,
+    "sinif": "hic"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 24,
+    "maliyet": 2516.0127,
+    "sinif": "tek_istek"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 25,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 26,
+    "maliyet": 2281.58,
+    "sinif": "ara"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 27,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 28,
+    "maliyet": 2294.7567,
+    "sinif": "hemen"
+   },
+   {
+    "yontem": "MAPPO_ctde",
+    "tohum": 29,
+    "maliyet": 2365.6713,
+    "sinif": "ara"
+   }
+  ]
+ }
+}

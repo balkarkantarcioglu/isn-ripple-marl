@@ -1,0 +1,57 @@
+{
+ "uretici": "experiments/firma_esik_sinama.py",
+ "cekilis": [
+  700000,
+  700299
+ ],
+ "senaryolar": {
+  "hard1": {
+   "firmaya_ozgu": [
+    1,
+    4,
+    6
+   ],
+   "simetrik": [
+    6,
+    6,
+    6
+   ],
+   "firmaya_ozgu_ort": 2340.99,
+   "simetrik_ort": 2351.26,
+   "fark": -10.27,
+   "standart_hata": 5.96
+  },
+  "hard2": {
+   "firmaya_ozgu": [
+    1,
+    2,
+    4
+   ],
+   "simetrik": [
+    2,
+    2,
+    2
+   ],
+   "firmaya_ozgu_ort": 2151.15,
+   "simetrik_ort": 2181.92,
+   "fark": -30.77,
+   "standart_hata": 6.5
+  },
+  "hard3": {
+   "firmaya_ozgu": [
+    2,
+    3,
+    6
+   ],
+   "simetrik": [
+    2,
+    2,
+    2
+   ],
+   "firmaya_ozgu_ort": 2031.72,
+   "simetrik_ort": 2063.45,
+   "fark": -31.73,
+   "standart_hata": 5.64
+  }
+ }
+}

@@ -1,0 +1,274 @@
+{
+ "uretici": "scripts/g11_paylasim_sira_iki_kume.py",
+ "n": 300,
+ "kumeler": {
+  "0_299": {
+   "spec": "configs/campaign/g10.yaml",
+   "cekilis": [
+    0,
+    299
+   ],
+   "paylasim": {
+    "emp": {
+     "paylasim_payi_yuzde": 0.0,
+     "paylasim_birim_ort": 0.0,
+     "paylasimli_gerceklesme": 0,
+     "b1_maliyet": 2229.5486666666675,
+     "b2_maliyet": 2229.5486666666675,
+     "b1_eksi_b2": 0.0,
+     "b1_eksi_b2_yuzde": 0.0
+    },
+    "partial": {
+     "paylasim_payi_yuzde": 0.0,
+     "paylasim_birim_ort": 0.0,
+     "paylasimli_gerceklesme": 0,
+     "b1_maliyet": 2229.5046666666676,
+     "b2_maliyet": 2229.5046666666676,
+     "b1_eksi_b2": 0.0,
+     "b1_eksi_b2_yuzde": 0.0
+    },
+    "poisson": {
+     "paylasim_payi_yuzde": 1.6554607604949432,
+     "paylasim_birim_ort": 0.9766666666666667,
+     "paylasimli_gerceklesme": 169,
+     "b1_maliyet": 2393.227333333334,
+     "b2_maliyet": 2397.8426666666674,
+     "b1_eksi_b2": -4.615333333333329,
+     "b1_eksi_b2_yuzde": -0.19247857240563992
+    },
+    "full": {
+     "paylasim_payi_yuzde": 2.4379155537875774,
+     "paylasim_birim_ort": 1.43,
+     "paylasimli_gerceklesme": 199,
+     "b1_maliyet": 2428.0620000000004,
+     "b2_maliyet": 2434.0013333333336,
+     "b1_eksi_b2": -5.939333333333302,
+     "b1_eksi_b2_yuzde": -0.24401520459314874
+    },
+    "hard1": {
+     "paylasim_payi_yuzde": 0.0,
+     "paylasim_birim_ort": 0.0,
+     "paylasimli_gerceklesme": 0,
+     "b1_maliyet": 2345.182666666667,
+     "b2_maliyet": 2345.182666666667,
+     "b1_eksi_b2": 0.0,
+     "b1_eksi_b2_yuzde": 0.0
+    },
+    "hard2": {
+     "paylasim_payi_yuzde": 0.0,
+     "paylasim_birim_ort": 0.0,
+     "paylasimli_gerceklesme": 0,
+     "b1_maliyet": 2189.6753333333354,
+     "b2_maliyet": 2189.6753333333354,
+     "b1_eksi_b2": 0.0,
+     "b1_eksi_b2_yuzde": 0.0
+    },
+    "hard3": {
+     "paylasim_payi_yuzde": 0.0,
+     "paylasim_birim_ort": 0.0,
+     "paylasimli_gerceklesme": 0,
+     "b1_maliyet": 2090.0653333333335,
+     "b2_maliyet": 2090.0653333333335,
+     "b1_eksi_b2": 0.0,
+     "b1_eksi_b2_yuzde": 0.0
+    }
+   },
+   "sira": {
+    "hard1": {
+     "politika": "B2_greedy_substitute",
+     "maliyet_olagan": 2345.182666666667,
+     "maliyet_ters": 2347.5313333333334,
+     "fark_ort": 2.3486666666666514,
+     "fark_se": 4.681265835949729,
+     "fark_binde": 1.0014855985631756,
+     "farkli_gerceklesme": 297,
+     "fark_mutlak_max": 253.9999999999991
+    },
+    "hard2": {
+     "politika": "B2_greedy_substitute",
+     "maliyet_olagan": 2189.6753333333354,
+     "maliyet_ters": 2198.0500000000015,
+     "fark_ort": 8.374666666666664,
+     "fark_se": 6.798988028400305,
+     "fark_binde": 3.8246157040632767,
+     "farkli_gerceklesme": 299,
+     "fark_mutlak_max": 449.39999999999964
+    },
+    "hard3": {
+     "politika": "B2_greedy_substitute",
+     "maliyet_olagan": 2090.0653333333335,
+     "maliyet_ters": 2099.581333333333,
+     "fark_ort": 9.5159999999999,
+     "fark_se": 7.300459602214593,
+     "fark_binde": 4.552967722221076,
+     "farkli_gerceklesme": 299,
+     "fark_mutlak_max": 391.5999999999997
+    },
+    "poisson": {
+     "politika": "B1_kural",
+     "maliyet_olagan": 2393.227333333334,
+     "maliyet_ters": 2393.4046666666673,
+     "fark_ort": 0.17733333333333728,
+     "fark_se": 0.18988953740974948,
+     "fark_binde": 0.0740979892981349,
+     "farkli_gerceklesme": 29,
+     "fark_mutlak_max": 23.000000000000455
+    },
+    "full": {
+     "politika": "B1_kural",
+     "maliyet_olagan": 2428.0620000000004,
+     "maliyet_ters": 2428.140000000001,
+     "fark_ort": 0.07799999999999727,
+     "fark_se": 0.19627679361082098,
+     "fark_binde": 0.032124385621123866,
+     "farkli_gerceklesme": 46,
+     "fark_mutlak_max": 24.000000000000455
+    },
+    "emp": {
+     "politika": "B1_kural",
+     "maliyet_olagan": 2229.5486666666675,
+     "maliyet_ters": 2229.5486666666675,
+     "fark_ort": 0.0,
+     "fark_se": 0.0,
+     "fark_binde": 0.0,
+     "farkli_gerceklesme": 0,
+     "fark_mutlak_max": 0.0
+    }
+   }
+  },
+  "700000_700299": {
+   "spec": "configs/campaign/g10_700.yaml",
+   "cekilis": [
+    700000,
+    700299
+   ],
+   "paylasim": {
+    "emp": {
+     "paylasim_payi_yuzde": 0.0,
+     "paylasim_birim_ort": 0.0,
+     "paylasimli_gerceklesme": 0,
+     "b1_maliyet": 2229.5433333333335,
+     "b2_maliyet": 2229.5433333333335,
+     "b1_eksi_b2": 0.0,
+     "b1_eksi_b2_yuzde": 0.0
+    },
+    "partial": {
+     "paylasim_payi_yuzde": 0.0,
+     "paylasim_birim_ort": 0.0,
+     "paylasimli_gerceklesme": 0,
+     "b1_maliyet": 2229.4466666666676,
+     "b2_maliyet": 2229.4466666666676,
+     "b1_eksi_b2": 0.0,
+     "b1_eksi_b2_yuzde": 0.0
+    },
+    "poisson": {
+     "paylasim_payi_yuzde": 1.9154929577464788,
+     "paylasim_birim_ort": 1.1333333333333333,
+     "paylasimli_gerceklesme": 178,
+     "b1_maliyet": 2392.023333333334,
+     "b2_maliyet": 2397.0620000000004,
+     "b1_eksi_b2": -5.03866666666664,
+     "b1_eksi_b2_yuzde": -0.21020176644019384
+    },
+    "full": {
+     "paylasim_payi_yuzde": 2.708675695585652,
+     "paylasim_birim_ort": 1.5933333333333333,
+     "paylasimli_gerceklesme": 203,
+     "b1_maliyet": 2425.949333333334,
+     "b2_maliyet": 2432.109333333334,
+     "b1_eksi_b2": -6.160000000000003,
+     "b1_eksi_b2_yuzde": -0.25327808727897105
+    },
+    "hard1": {
+     "paylasim_payi_yuzde": 0.0,
+     "paylasim_birim_ort": 0.0,
+     "paylasimli_gerceklesme": 0,
+     "b1_maliyet": 2351.2566666666667,
+     "b2_maliyet": 2351.2566666666667,
+     "b1_eksi_b2": 0.0,
+     "b1_eksi_b2_yuzde": 0.0
+    },
+    "hard2": {
+     "paylasim_payi_yuzde": 0.0,
+     "paylasim_birim_ort": 0.0,
+     "paylasimli_gerceklesme": 0,
+     "b1_maliyet": 2212.8120000000013,
+     "b2_maliyet": 2212.8120000000013,
+     "b1_eksi_b2": 0.0,
+     "b1_eksi_b2_yuzde": 0.0
+    },
+    "hard3": {
+     "paylasim_payi_yuzde": 0.0,
+     "paylasim_birim_ort": 0.0,
+     "paylasimli_gerceklesme": 0,
+     "b1_maliyet": 2109.256666666666,
+     "b2_maliyet": 2109.256666666666,
+     "b1_eksi_b2": 0.0,
+     "b1_eksi_b2_yuzde": 0.0
+    }
+   },
+   "sira": {
+    "hard1": {
+     "politika": "B2_greedy_substitute",
+     "maliyet_olagan": 2351.2566666666667,
+     "maliyet_ters": 2351.1653333333334,
+     "fark_ort": -0.09133333333333515,
+     "fark_se": 4.624383555853272,
+     "fark_binde": -0.038844476074497106,
+     "farkli_gerceklesme": 300,
+     "fark_mutlak_max": 237.99999999999955
+    },
+    "hard2": {
+     "politika": "B2_greedy_substitute",
+     "maliyet_olagan": 2212.8120000000013,
+     "maliyet_ters": 2206.669333333335,
+     "fark_ort": -6.14266666666666,
+     "fark_se": 6.337242940913578,
+     "fark_binde": -2.775955059294082,
+     "farkli_gerceklesme": 299,
+     "fark_mutlak_max": 369.0
+    },
+    "hard3": {
+     "politika": "B2_greedy_substitute",
+     "maliyet_olagan": 2109.256666666666,
+     "maliyet_ters": 2105.4593333333332,
+     "fark_ort": -3.7973333333333033,
+     "fark_se": 7.3266923597874785,
+     "fark_binde": -1.800318279583473,
+     "farkli_gerceklesme": 299,
+     "fark_mutlak_max": 389.9999999999993
+    },
+    "poisson": {
+     "politika": "B1_kural",
+     "maliyet_olagan": 2392.023333333334,
+     "maliyet_ters": 2392.386000000001,
+     "fark_ort": 0.3626666666666582,
+     "fark_se": 0.18465013670187377,
+     "fark_binde": 0.15161502047777883,
+     "farkli_gerceklesme": 50,
+     "fark_mutlak_max": 20.0
+    },
+    "full": {
+     "politika": "B1_kural",
+     "maliyet_olagan": 2425.949333333334,
+     "maliyet_ters": 2425.925333333334,
+     "fark_ort": -0.023999999999987268,
+     "fark_se": 0.2018660770002677,
+     "fark_binde": -0.009893034314533882,
+     "farkli_gerceklesme": 58,
+     "fark_mutlak_max": 24.999999999999545
+    },
+    "emp": {
+     "politika": "B1_kural",
+     "maliyet_olagan": 2229.5433333333335,
+     "maliyet_ters": 2229.5433333333335,
+     "fark_ort": 0.0,
+     "fark_se": 0.0,
+     "fark_binde": 0.0,
+     "farkli_gerceklesme": 0,
+     "fark_mutlak_max": 0.0
+    }
+   }
+  }
+ }
+}

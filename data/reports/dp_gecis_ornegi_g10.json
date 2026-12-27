@@ -1,0 +1,4593 @@
+{
+ "kampanya": "g10",
+ "senaryo": "det (g10.yaml)",
+ "p_yenileme": "hedefe_tamamla",
+ "firma_toplam": 607.2,
+ "ag_toplam": 1821.6,
+ "dp_deger": 1821.6,
+ "ortam_maliyeti": 1821.6,
+ "ortam_df": 114,
+ "ortam_ikame_birimi": 48,
+ "ortam_kayip_siparis": 0,
+ "durum_uyusmazligi": 0,
+ "ikame_karari_gunu": 4,
+ "ikame_gunleri": [
+  74,
+  86,
+  98,
+  110
+ ],
+ "parametreler": {
+  "s": 2,
+  "S": 4,
+  "lt_ff": 4,
+  "lt_sf": 2,
+  "init": 4,
+  "h": 1.0,
+  "kayip": 5.0,
+  "prim": 1.2,
+  "lambda": 8.0
+ },
+ "gunler": [
+  {
+   "gun": 0,
+   "once": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.0,
+   "pencere": false
+  },
+  {
+   "gun": 1,
+   "once": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.0,
+   "pencere": false
+  },
+  {
+   "gun": 2,
+   "once": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.0,
+   "pencere": false
+  },
+  {
+   "gun": 3,
+   "once": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 4,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 5,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 6,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 7,
+   "once": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 8,
+   "once": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.0,
+   "pencere": false
+  },
+  {
+   "gun": 9,
+   "once": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 10,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 11,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 12,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 13,
+   "once": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 14,
+   "once": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.0,
+   "pencere": false
+  },
+  {
+   "gun": 15,
+   "once": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 16,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 17,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 18,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 19,
+   "once": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 20,
+   "once": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.0,
+   "pencere": false
+  },
+  {
+   "gun": 21,
+   "once": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 22,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 23,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 24,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 25,
+   "once": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 26,
+   "once": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.0,
+   "pencere": false
+  },
+  {
+   "gun": 27,
+   "once": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 28,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 29,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 30,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 31,
+   "once": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 32,
+   "once": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.0,
+   "pencere": false
+  },
+  {
+   "gun": 33,
+   "once": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 34,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 35,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 36,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 37,
+   "once": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 38,
+   "once": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.0,
+   "pencere": false
+  },
+  {
+   "gun": 39,
+   "once": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 40,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 41,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 42,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 43,
+   "once": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 44,
+   "once": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.0,
+   "pencere": false
+  },
+  {
+   "gun": 45,
+   "once": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 46,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 47,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 48,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 49,
+   "once": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 50,
+   "once": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.0,
+   "pencere": false
+  },
+  {
+   "gun": 51,
+   "once": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 52,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 53,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 54,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 55,
+   "once": [
+    2,
+    4,
+    [
+     0,
+     2
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": false
+  },
+  {
+   "gun": 56,
+   "once": [
+    2,
+    4,
+    [
+     2,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.0,
+   "pencere": false
+  },
+  {
+   "gun": 57,
+   "once": [
+    4,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": false
+  },
+  {
+   "gun": 58,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": true
+  },
+  {
+   "gun": 59,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 7.0,
+   "pencere": true
+  },
+  {
+   "gun": 60,
+   "once": [
+    3,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    2,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": true
+  },
+  {
+   "gun": 61,
+   "once": [
+    2,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    2,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": true
+  },
+  {
+   "gun": 62,
+   "once": [
+    2,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    2,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 6.0,
+   "pencere": true
+  },
+  {
+   "gun": 63,
+   "once": [
+    2,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    1,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 5.0,
+   "pencere": true
+  },
+  {
+   "gun": 64,
+   "once": [
+    1,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    1,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 5.0,
+   "pencere": true
+  },
+  {
+   "gun": 65,
+   "once": [
+    1,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    1,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 5.0,
+   "pencere": true
+  },
+  {
+   "gun": 66,
+   "once": [
+    1,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 4.0,
+   "pencere": true
+  },
+  {
+   "gun": 67,
+   "once": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 4.0,
+   "pencere": true
+  },
+  {
+   "gun": 68,
+   "once": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 4.0,
+   "pencere": true
+  },
+  {
+   "gun": 69,
+   "once": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 3.0,
+   "pencere": true
+  },
+  {
+   "gun": 70,
+   "once": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 3.0,
+   "pencere": true
+  },
+  {
+   "gun": 71,
+   "once": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 3.0,
+   "pencere": true
+  },
+  {
+   "gun": 72,
+   "once": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 2.0,
+   "pencere": true
+  },
+  {
+   "gun": 73,
+   "once": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 2.0,
+   "pencere": true
+  },
+  {
+   "gun": 74,
+   "once": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "ikame",
+   "karar_verilebilir": true,
+   "istenen": 4,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "maliyet": 2.0,
+   "pencere": true
+  },
+  {
+   "gun": 75,
+   "once": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "maliyet": 1.0,
+   "pencere": true
+  },
+  {
+   "gun": 76,
+   "once": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 1.0,
+   "pencere": true
+  },
+  {
+   "gun": 77,
+   "once": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 1.0,
+   "pencere": true
+  },
+  {
+   "gun": 78,
+   "once": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.8,
+   "pencere": true
+  },
+  {
+   "gun": 79,
+   "once": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 4.0,
+   "pencere": true
+  },
+  {
+   "gun": 80,
+   "once": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 4.0,
+   "pencere": true
+  },
+  {
+   "gun": 81,
+   "once": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 3.0,
+   "pencere": true
+  },
+  {
+   "gun": 82,
+   "once": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 3.0,
+   "pencere": true
+  },
+  {
+   "gun": 83,
+   "once": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 3.0,
+   "pencere": true
+  },
+  {
+   "gun": 84,
+   "once": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 2.0,
+   "pencere": true
+  },
+  {
+   "gun": 85,
+   "once": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 2.0,
+   "pencere": true
+  },
+  {
+   "gun": 86,
+   "once": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "ikame",
+   "karar_verilebilir": true,
+   "istenen": 4,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "maliyet": 2.0,
+   "pencere": true
+  },
+  {
+   "gun": 87,
+   "once": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "maliyet": 1.0,
+   "pencere": true
+  },
+  {
+   "gun": 88,
+   "once": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 1.0,
+   "pencere": true
+  },
+  {
+   "gun": 89,
+   "once": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 1.0,
+   "pencere": true
+  },
+  {
+   "gun": 90,
+   "once": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.8,
+   "pencere": true
+  },
+  {
+   "gun": 91,
+   "once": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 4.0,
+   "pencere": true
+  },
+  {
+   "gun": 92,
+   "once": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 4.0,
+   "pencere": true
+  },
+  {
+   "gun": 93,
+   "once": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 3.0,
+   "pencere": true
+  },
+  {
+   "gun": 94,
+   "once": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 3.0,
+   "pencere": true
+  },
+  {
+   "gun": 95,
+   "once": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 3.0,
+   "pencere": true
+  },
+  {
+   "gun": 96,
+   "once": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 2.0,
+   "pencere": true
+  },
+  {
+   "gun": 97,
+   "once": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 2.0,
+   "pencere": true
+  },
+  {
+   "gun": 98,
+   "once": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "ikame",
+   "karar_verilebilir": true,
+   "istenen": 4,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "maliyet": 2.0,
+   "pencere": true
+  },
+  {
+   "gun": 99,
+   "once": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "maliyet": 1.0,
+   "pencere": true
+  },
+  {
+   "gun": 100,
+   "once": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 1.0,
+   "pencere": true
+  },
+  {
+   "gun": 101,
+   "once": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 1.0,
+   "pencere": true
+  },
+  {
+   "gun": 102,
+   "once": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.8,
+   "pencere": true
+  },
+  {
+   "gun": 103,
+   "once": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 4.0,
+   "pencere": true
+  },
+  {
+   "gun": 104,
+   "once": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 4.0,
+   "pencere": true
+  },
+  {
+   "gun": 105,
+   "once": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 3.0,
+   "pencere": true
+  },
+  {
+   "gun": 106,
+   "once": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 3.0,
+   "pencere": true
+  },
+  {
+   "gun": 107,
+   "once": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 3.0,
+   "pencere": true
+  },
+  {
+   "gun": 108,
+   "once": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 2.0,
+   "pencere": true
+  },
+  {
+   "gun": 109,
+   "once": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 2.0,
+   "pencere": true
+  },
+  {
+   "gun": 110,
+   "once": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "ikame",
+   "karar_verilebilir": true,
+   "istenen": 4,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "maliyet": 2.0,
+   "pencere": true
+  },
+  {
+   "gun": 111,
+   "once": [
+    0,
+    2,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     4
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "maliyet": 1.0,
+   "pencere": true
+  },
+  {
+   "gun": 112,
+   "once": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     4,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 1.0,
+   "pencere": true
+  },
+  {
+   "gun": 113,
+   "once": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     4,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 1.0,
+   "pencere": true
+  },
+  {
+   "gun": 114,
+   "once": [
+    0,
+    1,
+    [
+     0,
+     0
+    ],
+    [
+     4,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 8.8,
+   "pencere": true
+  },
+  {
+   "gun": 115,
+   "once": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 4.0,
+   "pencere": true
+  },
+  {
+   "gun": 116,
+   "once": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 4.0,
+   "pencere": true
+  },
+  {
+   "gun": 117,
+   "once": [
+    0,
+    4,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 1,
+   "sevk": 1,
+   "sonra": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 3.0,
+   "pencere": true
+  },
+  {
+   "gun": 118,
+   "once": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": true,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 3.0,
+   "pencere": false
+  },
+  {
+   "gun": 119,
+   "once": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "karar": "bekle",
+   "karar_verilebilir": false,
+   "istenen": 0,
+   "siparis": 0,
+   "sevk": 0,
+   "sonra": [
+    0,
+    3,
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ],
+   "maliyet": 3.0,
+   "pencere": false
+  }
+ ]
+}
